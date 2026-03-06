@@ -1,0 +1,3261 @@
+{
+  "metadata": {
+    "studentName": "Ana Júlia",
+    "mentorName": "Melo",
+    "welcomeMessage": "Olá, Ana Júlia. O foco agora é total em Química. Vamos construir sua base com profundidade. Cada erro é uma oportunidade de entender o mecanismo. Respire e leia com atenção."
+  },
+  "subjects": [
+    {
+      "id": "quimica",
+      "title": "Química Avançada",
+      "icon": "flask",
+      "topics": [
+        {
+          "id": "q-lvl1",
+          "title": "Nível 1: Fundamentos Atômicos e Leis",
+          "description": "Estrutura Atômica, Tabela Periódica e Leis Ponderais",
+          "introMessage": "Você está prestes a iniciar o módulo Nível 1: Fundamentos Atômicos e Leis. Respire fundo. A Fase 1 foca na construção da base. A Fase 2 exigirá tudo o que você aprendeu.",
+          "phases": [
+            {
+              "id": "q-lvl1-p1",
+              "title": "Fase 1: Conceitos Fundamentais",
+              "description": "Domine a base antes de avançar.",
+              "questions": [
+                {
+                  "id": "q1-1",
+                  "text": "A Lei de Lavoisier, fundamental para a estequiometria moderna, postula a conservação das massas em sistemas fechados. Considere a reação de decomposição térmica do Carbonato de Cálcio (CaCO₃) em um recipiente hermeticamente fechado. Se iniciarmos o processo com 100g de CaCO₃ puro e, após o aquecimento, verificarmos a formação de 56g de Óxido de Cálcio (CaO) sólido, qual deve ser a massa de Dióxido de Carbono (CO₂) presente no sistema, e o que aconteceria com a medição da massa total se o recipiente fosse aberto durante o processo?",
+                  "context": "Pense no sistema como uma balança que não pode perder nada. Tudo o que existia antes (reagentes) deve continuar existindo depois (produtos), apenas rearranjado. Se o sistema abre, gases escapam.",
+                  "hint": "Dica de Raciocínio: 1. Aplique Lavoisier: Massa Reagentes = Massa Produtos. <br/>2. A equação é: 100g (CaCO₃) = 56g (CaO) + X (CO₂). <br/>3. Para a segunda parte da pergunta: O CO₂ é um gás. Se você abrir a tampa de uma panela de pressão, o vapor fica ou sai? O que acontece com o peso da panela?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "44g de CO₂; A massa total diminuiria se aberto."
+                    },
+                    {
+                      "id": "b",
+                      "text": "44g de CO₂; A massa total aumentaria se aberto.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "56g de CO₂; A massa permaneceria constante."
+                    },
+                    {
+                      "id": "d",
+                      "text": "100g de CO₂; A massa total diminuiria."
+                    }
+                  ],
+                  "explanation": "<strong>Análise Detalhada:</strong><br/><br/>1. <strong>Cálculo da Massa:</strong> Pela Lei de Lavoisier, a soma das massas dos reagentes é igual à soma das massas dos produtos. <br/><em>Massa(CaCO₃) = Massa(CaO) + Massa(CO₂)</em><br/>100g = 56g + X<br/>X = 100 - 56 = <mark>44g de CO₂</mark>.<br/><br/>2. <strong>Sistema Aberto vs. Fechado:</strong> O CO₂ é um gás. Em um sistema fechado, ele fica preso e a massa total (sólido + gás) continua 100g. Se o recipiente for aberto, o gás CO₂ escapa para a atmosfera. A balança registraria apenas a massa do sólido restante (CaO), ou seja, 56g. Portanto, a massa medida <mark>diminuiria</mark>."
+                },
+                {
+                  "id": "q1-2",
+                  "text": "O modelo atômico de Rutherford-Bohr revolucionou a compreensão da estrutura da matéria ao introduzir a quantização da energia. Ao observar os fogos de artifício, vemos cores vibrantes (vermelho para estrôncio, verde para bário). Como esse modelo explica a emissão dessas luzes coloridas específicas quando os sais são aquecidos?",
+                  "context": "Imagine os elétrons como planetas em órbitas específicas. Eles não podem ficar 'no meio do caminho'. Para mudar de órbita, precisam de energia. Quando voltam, devolvem essa energia.",
+                  "hint": "O calor fornece energia aos elétrons. Eles ficam 'excitados' e saltam para camadas mais externas (mais energéticas). Mas essa posição é instável. Eles querem voltar para casa (estado fundamental). O que eles precisam soltar para voltar? E essa energia solta sai na forma de quê?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Os elétrons absorvem luz ao pular para camadas mais internas."
+                    },
+                    {
+                      "id": "b",
+                      "text": "O núcleo do átomo vibra e emite fótons de luz visível."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Os elétrons saltam para camadas externas ao absorver energia e, ao retornarem, emitem fótons de luz.",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "Os elétrons colidem uns com os outros gerando faíscas coloridas."
+                    }
+                  ],
+                  "explanation": "<strong>Mecanismo de Luminescência:</strong><br/><br/>1. <strong>Absorção (Salto Quântico):</strong> O calor da pólvora fornece energia. Os elétrons absorvem essa energia e saltam de uma camada interna (menos energia) para uma externa (mais energia). O átomo fica <mark>excitado</mark>.<br/><br/>2. <strong>Emissão (Retorno):</strong> O estado excitado é instável. O elétron retorna bruscamente para sua camada original. A diferença de energia entre as camadas é liberada na forma de uma onda eletromagnética: <mark>Luz (Fóton)</mark>.<br/><br/>3. <strong>Cor Específica:</strong> Cada elemento tem distâncias únicas entre as camadas, logo, emite uma cor (comprimento de onda) única."
+                },
+                {
+                  "id": "q1-3",
+                  "text": "Considere o isótopo do Carbono-14 (¹⁴C), utilizado na datação de fósseis. Sabendo que o número atômico do Carbono é 6, determine o número de prótons, nêutrons e elétrons em um átomo neutro de ¹⁴C e explique o que o diferencia do Carbono-12 (¹²C).",
+                  "context": "A identidade de um elemento (seu CPF) é o número de prótons (Z). A massa (A) é a soma do núcleo (prótons + nêutrons).",
+                  "hint": "Z = 6 (dado no enunciado). Em átomo neutro, prótons = elétrons. A massa (o número em cima, 14) é P + N. Use isso para achar N. Isótopos são 'irmãos' do mesmo elemento: mesmo DNA (prótons), mas pesos diferentes (nêutrons).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "6 prótons, 6 elétrons, 8 nêutrons; Diferem pelo número de nêutrons.",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "6 prótons, 6 elétrons, 6 nêutrons; Diferem pelo número de elétrons."
+                    },
+                    {
+                      "id": "c",
+                      "text": "14 prótons, 14 elétrons, 6 nêutrons; Diferem pela massa."
+                    },
+                    {
+                      "id": "d",
+                      "text": "8 prótons, 6 elétrons, 6 nêutrons; Diferem pelo número atômico."
+                    }
+                  ],
+                  "explanation": "<strong>Estrutura do ¹⁴C:</strong><br/><br/>1. <strong>Prótons (Z):</strong> O número atômico do Carbono é 6. Logo, <mark>P = 6</mark>.<br/>2. <strong>Elétrons (e⁻):</strong> Como é neutro, cargas positivas igualam as negativas. <mark>E = 6</mark>.<br/>3. <strong>Nêutrons (N):</strong> Massa (A) = P + N. <br/>14 = 6 + N → N = 14 - 6 = <mark>8 nêutrons</mark>.<br/><br/><strong>Diferença para o ¹²C:</strong> O Carbono-12 tem massa 12 (6 prótons + 6 nêutrons). A diferença é apenas o número de <mark>nêutrons</mark> (isótopos)."
+                },
+                {
+                  "id": "q1-4",
+                  "text": "O modelo atômico de Dalton, proposto no início do século XIX, foi o primeiro a ter base científica. Embora superado, ele introduziu conceitos cruciais. Qual das alternativas abaixo descreve corretamente uma das principais postulações de Dalton e sua limitação à luz do conhecimento atual?",
+                  "context": "Dalton imaginava o átomo como uma bola de bilhar: maciça, indivisível e indestrutível. Hoje sabemos que o átomo tem 'peças' menores dentro dele.",
+                  "hint": "Pense na 'Bola de Bilhar'. Dalton dizia que nada era menor que o átomo. Mas depois descobrimos elétrons, prótons... O que isso diz sobre a 'indivisibilidade'?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Átomos são esferas maciças e indivisíveis; Limitação: Descoberta das partículas subatômicas.",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "Átomos possuem um núcleo denso e positivo; Limitação: Não explicava a estabilidade do elétron."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Átomos são compostos por 'pudim de passas'; Limitação: Experimento de Rutherford."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Átomos de elementos diferentes têm a mesma massa; Limitação: Isótopos."
+                    }
+                  ],
+                  "explanation": "<strong>Modelo de Dalton (1808):</strong><br/><br/>1. <strong>Postulado:</strong> Dalton afirmou que o átomo era a menor parte da matéria, uma esfera <mark>maciça, indivisível e indestrutível</mark> (Modelo da Bola de Bilhar).<br/><br/>2. <strong>Limitação Atual:</strong> Com a descoberta do elétron (Thomson) e posteriormente do núcleo (Rutherford), provou-se que o átomo <mark>é divisível</mark> em partículas subatômicas (prótons, nêutrons, elétrons)."
+                },
+                {
+                  "id": "q1-5",
+                  "text": "J.J. Thomson, ao realizar experimentos com tubos de raios catódicos, descobriu a primeira partícula subatômica. Essa descoberta levou à proposição de um novo modelo atômico. Qual foi a partícula descoberta e qual a característica central do modelo de Thomson?",
+                  "context": "Thomson viu que saíam raios negativos do átomo. Se o átomo é neutro, mas tem coisas negativas dentro, ele precisa ter uma massa positiva para compensar.",
+                  "hint": "Raios catódicos são atraídos pelo polo positivo, logo são negativos. O modelo de Thomson é conhecido por um doce inglês (ou panetone). Uma massa positiva com 'passas' negativas incrustadas.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Próton; Modelo do Sistema Solar."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Elétron; Modelo do Pudim de Passas.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Nêutron; Modelo da Bola de Bilhar."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Elétron; Modelo das Órbitas Estacionárias."
+                    }
+                  ],
+                  "explanation": "<strong>Descoberta de Thomson (1897):</strong><br/><br/>1. <strong>Partícula:</strong> Os raios catódicos eram feixes de partículas com carga negativa e massa muito pequena: os <mark>elétrons</mark>.<br/><br/>2. <strong>Modelo:</strong> Para explicar a neutralidade do átomo, Thomson propôs que o átomo seria uma esfera de carga positiva fluida, onde os elétrons estariam incrustados como passas em um pudim (<mark>Modelo do Pudim de Passas</mark>)."
+                },
+                {
+                  "id": "q1-6",
+                  "text": "O experimento de Rutherford, bombardeando uma fina lâmina de ouro com partículas alfa (positivas), revelou que a maior parte do átomo é espaço vazio. O que aconteceu com a minoria das partículas alfa que colidiu com o centro do átomo, e o que isso provou?",
+                  "context": "Se o átomo fosse maciço (Dalton) ou um pudim mole (Thomson), as partículas alfa passariam direto ou desviariam pouco. Mas algumas bateram e voltaram, como se tivessem atingido um muro de concreto.",
+                  "hint": "Partículas alfa são positivas. O núcleo também é positivo. Positivo com positivo se repele. Se a partícula bateu e voltou, ela encontrou algo muito denso e de mesma carga.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Atravessaram sem desvio; Provou que o átomo é neutro."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Foram absorvidas; Provou a existência de nêutrons."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Sofreram grande desvio ou ricochetearam; Provou a existência de um núcleo denso e positivo.",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "Desviaram levemente; Provou que os elétrons orbitam o núcleo."
+                    }
+                  ],
+                  "explanation": "<strong>Experimento de Rutherford (1911):</strong><br/><br/>1. <strong>Observação:</strong> A maioria das partículas passou direto (o átomo é vazio). Porém, uma pequena fração (1 em 20.000) bateu e voltou ou desviou bruscamente.<br/><br/>2. <strong>Conclusão:</strong> Toda a massa e a carga positiva do átomo estão concentradas em uma região minúscula e densa no centro: o <mark>Núcleo Atômico</mark>. A repulsão elétrica entre o núcleo (+) e a partícula alfa (+) causou o desvio."
+                },
+                {
+                  "id": "q1-7",
+                  "text": "Comparando os isótopos, isóbaros e isótonos, qual é a relação correta entre os átomos A (Z=20, A=40) e B (Z=19, A=40)?",
+                  "context": "Z = Número Atômico (Prótons). A = Número de Massa. N = Nêutrons (A - Z).<br/>Isóto<strong>P</strong>os: Mesmo P.<br/>Isób<strong>A</strong>ros: Mesmo A.<br/>Isóto<strong>N</strong>os: Mesmo N.",
+                  "hint": "Olhe para os números dados. Átomo A tem Massa 40. Átomo B tem Massa 40. Eles têm o mesmo 'A'. Qual o nome dessa relação?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "São Isótopos."
+                    },
+                    {
+                      "id": "b",
+                      "text": "São Isótonos."
+                    },
+                    {
+                      "id": "c",
+                      "text": "São Isóbaros.",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "São Isoeletrônicos."
+                    }
+                  ],
+                  "explanation": "<strong>Classificação Atômica:</strong><br/><br/>1. <strong>Análise de A:</strong> Z=20, A=40.<br/>2. <strong>Análise de B:</strong> Z=19, A=40.<br/><br/>3. <strong>Comparação:</strong> Eles têm números atômicos diferentes (elementos diferentes), mas possuem o mesmo Número de Massa (A = 40).<br/>Logo, são <mark>Isóbaros</mark> (iso = igual, baros = peso/massa)."
+                },
+                {
+                  "id": "q1-8",
+                  "text": "Na Tabela Periódica, a eletronegatividade é uma propriedade periódica fundamental que indica a tendência de um átomo em atrair elétrons em uma ligação química. Como essa propriedade varia ao longo de um período (linha horizontal) e de um grupo (coluna vertical)?",
+                  "context": "Eletronegatividade é a 'fome' por elétrons. O Flúor é o elemento mais 'fominha'. O Frâncio é o menos. Onde eles estão na tabela?",
+                  "hint": "Lembre da frase: 'Fui Ontem No Clube, Briguei I Saí Correndo Para o Hospital'. O F (Flúor) é o rei, está no canto superior direito. O raio atômico é o oposto: quanto menor o átomo, mais perto o núcleo está da borda, mais forte ele puxa.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Aumenta da esquerda para a direita; Aumenta de cima para baixo."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Diminui da esquerda para a direita; Aumenta de baixo para cima."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Aumenta da esquerda para a direita; Aumenta de baixo para cima.",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "Permanece constante no período; Diminui no grupo."
+                    }
+                  ],
+                  "explanation": "<strong>Tendência da Eletronegatividade:</strong><br/><br/>1. <strong>No Período (→):</strong> O número atômico aumenta, a carga nuclear aumenta e o raio diminui. O núcleo atrai os elétrons com mais força. Logo, a eletronegatividade <mark>aumenta</mark>.<br/><br/>2. <strong>No Grupo (↑):</strong> Ao subir, o número de camadas diminui. O elétron fica mais perto do núcleo (menor raio/blindagem). A atração é maior. Logo, a eletronegatividade <mark>aumenta de baixo para cima</mark>.<br/><br/>Resumo: Cresce em direção ao Flúor (Canto Superior Direito)."
+                },
+                {
+                  "id": "q1-9",
+                  "text": "O Raio Atômico é a distância do núcleo até a camada de valência. Por que o raio atômico aumenta ao descermos em um grupo da Tabela Periódica, mesmo com o aumento do número de prótons (que atraem os elétrons)?",
+                  "context": "Imagine o átomo como uma cebola. Cada linha da tabela adiciona uma camada na cebola. O que acontece com o tamanho da cebola quando você põe mais camadas?",
+                  "hint": "Descer no grupo significa mudar de período (K, L, M, N...). Cada período é uma nova 'casca' eletrônica. O efeito de adicionar uma casca inteira supera o efeito de ter mais prótons puxando.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Porque a eletronegatividade diminui."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Porque o número de níveis de energia (camadas) aumenta.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Porque a repulsão entre os prótons expande o núcleo."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Porque a massa atômica aumenta."
+                    }
+                  ],
+                  "explanation": "<strong>Variação do Raio Atômico:</strong><br/><br/>Ao descer em um grupo (família), cada elemento adiciona uma nova camada eletrônica (nível de energia) completa ao redor do núcleo. Esse aumento no número de camadas (<mark>efeito de blindagem</mark>) afasta os elétrons de valência do núcleo, aumentando significativamente o tamanho do átomo, superando a atração extra causada pelo aumento da carga nuclear."
+                },
+                {
+                  "id": "q1-10",
+                  "text": "A Lei de Proust, ou Lei das Proporções Definidas, afirma que uma substância química composta é sempre formada pelos mesmos elementos combinados na mesma proporção em massa. Se 12g de Carbono reagem com 32g de Oxigênio para formar CO₂, quanto de Oxigênio seria necessário para reagir completamente com 6g de Carbono?",
+                  "context": "É como uma receita de bolo fixa. Se para 1 bolo uso 3 ovos, para meio bolo uso quantos ovos? A proporção C:O é fixa.",
+                  "hint": "Analise a proporção inicial: 12g C está para 32g O. <br/>Agora você tem 6g C. Isso é metade de 12g. <br/>Logo, você precisa de metade do Oxigênio também.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "32g"
+                    },
+                    {
+                      "id": "b",
+                      "text": "16g",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "8g"
+                    },
+                    {
+                      "id": "d",
+                      "text": "64g"
+                    }
+                  ],
+                  "explanation": "<strong>Lei de Proust (Proporcionalidade):</strong><br/><br/>1. <strong>Proporção Inicial:</strong> 12g Carbono reagem com 32g Oxigênio.<br/><br/>2. <strong>Nova Situação:</strong> Temos 6g de Carbono.<br/>Observe que 6g é a <mark>metade</mark> de 12g (dividiu por 2).<br/><br/>3. <strong>Conclusão:</strong> Para manter a proporção definida, a massa de Oxigênio também deve ser dividida por 2.<br/>32g / 2 = <mark>16g de Oxigênio</mark>."
+                },
+                {
+                  "id": "q1-11",
+                  "text": "Qual a distribuição eletrônica correta (Diagrama de Linus Pauling) para o íon Ferro III (Fe³⁺)? Dado: Número atômico do Ferro (Fe) = 26.",
+                  "context": "Cuidado! Primeiro faça a distribuição do átomo neutro. DEPOIS retire os elétrons. De onde tiramos os elétrons? Da camada mais externa (valência) ou da mais energética?",
+                  "hint": "1. Distribua 26 elétrons: 1s2 2s2 2p6 3s2 3p6 4s2 3d6. <br/>2. Identifique a camada de valência (a mais longe do núcleo, maior número). É a 4s. <br/>3. O íon é +3, então perdeu 3 elétrons. Tire 2 da 4s. Falta tirar 1. Tire do 3d.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d³"
+                    },
+                    {
+                      "id": "c",
+                      "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s²"
+                    },
+                    {
+                      "id": "d",
+                      "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶"
+                    }
+                  ],
+                  "explanation": "<strong>Distribuição Eletrônica de Íons:</strong><br/><br/>1. <strong>Ferro Neutro (Z=26):</strong> 1s² 2s² 2p⁶ 3s² 3p⁶ <mark>4s²</mark> 3d⁶.<br/>A camada de valência (mais externa) é a 4, mas o subnível mais energético é o 3d.<br/><br/>2. <strong>Formação do Fe³⁺:</strong> Devemos remover 3 elétrons, começando SEMPRE pela camada de valência (a mais externa).<br/>- Removemos os 2 elétrons de 4s.<br/>- Removemos mais 1 elétron de 3d (ficando 3d⁵).<br/><br/>3. <strong>Resultado:</strong> 1s² 2s² 2p⁶ 3s² 3p⁶ <mark>3d⁵</mark>."
+                },
+                {
+                  "id": "q1-12",
+                  "text": "O Princípio da Exclusão de Pauli estabelece uma regra fundamental para os elétrons em um orbital. O que esse princípio afirma?",
+                  "context": "Imagine um quarto (orbital) com beliches. Cada cama só cabe uma pessoa. Mas no orbital cabem dois elétrons. Como eles se acomodam sem brigar?",
+                  "hint": "Pauli diz que dois elétrons no mesmo átomo não podem ter a mesma 'identidade' (os 4 números quânticos iguais). Se eles estão no mesmo quarto (n, l, m iguais), o que precisa ser diferente? O giro (spin).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "É impossível determinar simultaneamente a posição e a velocidade de um elétron."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Em um mesmo orbital, podem existir no máximo dois elétrons com spins opostos.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Os elétrons preenchem os orbitais de menor energia primeiro."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Um orbital deve receber um elétron de cada vez antes de emparelhar."
+                    }
+                  ],
+                  "explanation": "<strong>Princípio da Exclusão de Pauli:</strong><br/><br/>Afirma que dois férmions (como elétrons) não podem ocupar o mesmo estado quântico simultaneamente. Na prática, isso significa que:<br/>1. Um orbital comporta no máximo <mark>dois elétrons</mark>.<br/>2. Esses elétrons devem ter <mark>spins opostos</mark> (↑↓) para que seus campos magnéticos não se repelem totalmente."
+                }
+              ],
+              "type": "standard"
+            },
+            {
+              "id": "q-lvl1-p2",
+              "title": "Fase 2: Aprofundamento Crítico",
+              "description": "Questões complexas com cronômetro de desbloqueio.",
+              "questions": [
+                {
+                  "id": "q1-1-hard",
+                  "text": "[DESAFIO] A Lei de Lavoisier, fundamental para a estequiometria moderna, postula a conservação das massas em sistemas fechados. Considere a reação de decomposição térmica do Carbonato de Cálcio (CaCO₃) em um recipiente hermeticamente fechado. Se iniciarmos o processo com 100g de CaCO₃ puro e, após o aquecimento, verificarmos a formação de 56g de Óxido de Cálcio (CaO) sólido, qual deve ser a massa de Dióxido de Carbono (CO₂) presente no sistema, e o que aconteceria com a medição da massa total se o recipiente fosse aberto durante o processo?",
+                  "context": "Pense no sistema como uma balança que não pode perder nada. Tudo o que existia antes (reagentes) deve continuar existindo depois (produtos), apenas rearranjado. Se o sistema abre, gases escapam.",
+                  "hint": "DICA AVANÇADA: Dica de Raciocínio: 1. Aplique Lavoisier: Massa Reagentes = Massa Produtos. <br/>2. A equação é: 100g (CaCO₃) = 56g (CaO) + X (CO₂). <br/>3. Para a segunda parte da pergunta: O CO₂ é um gás. Se você abrir a tampa de uma panela de pressão, o vapor fica ou sai? O que acontece com o peso da panela?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "44g de CO₂; A massa total diminuiria se aberto."
+                    },
+                    {
+                      "id": "b",
+                      "text": "44g de CO₂; A massa total aumentaria se aberto.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "56g de CO₂; A massa permaneceria constante."
+                    },
+                    {
+                      "id": "d",
+                      "text": "100g de CO₂; A massa total diminuiria."
+                    }
+                  ],
+                  "explanation": "<strong>Análise Detalhada:</strong><br/><br/>1. <strong>Cálculo da Massa:</strong> Pela Lei de Lavoisier, a soma das massas dos reagentes é igual à soma das massas dos produtos. <br/><em>Massa(CaCO₃) = Massa(CaO) + Massa(CO₂)</em><br/>100g = 56g + X<br/>X = 100 - 56 = <mark>44g de CO₂</mark>.<br/><br/>2. <strong>Sistema Aberto vs. Fechado:</strong> O CO₂ é um gás. Em um sistema fechado, ele fica preso e a massa total (sólido + gás) continua 100g. Se o recipiente for aberto, o gás CO₂ escapa para a atmosfera. A balança registraria apenas a massa do sólido restante (CaO), ou seja, 56g. Portanto, a massa medida <mark>diminuiria</mark>."
+                },
+                {
+                  "id": "q1-2-hard",
+                  "text": "[DESAFIO] O modelo atômico de Rutherford-Bohr revolucionou a compreensão da estrutura da matéria ao introduzir a quantização da energia. Ao observar os fogos de artifício, vemos cores vibrantes (vermelho para estrôncio, verde para bário). Como esse modelo explica a emissão dessas luzes coloridas específicas quando os sais são aquecidos?",
+                  "context": "Imagine os elétrons como planetas em órbitas específicas. Eles não podem ficar 'no meio do caminho'. Para mudar de órbita, precisam de energia. Quando voltam, devolvem essa energia.",
+                  "hint": "DICA AVANÇADA: O calor fornece energia aos elétrons. Eles ficam 'excitados' e saltam para camadas mais externas (mais energéticas). Mas essa posição é instável. Eles querem voltar para casa (estado fundamental). O que eles precisam soltar para voltar? E essa energia solta sai na forma de quê?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Os elétrons absorvem luz ao pular para camadas mais internas."
+                    },
+                    {
+                      "id": "b",
+                      "text": "O núcleo do átomo vibra e emite fótons de luz visível."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Os elétrons saltam para camadas externas ao absorver energia e, ao retornarem, emitem fótons de luz.",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "Os elétrons colidem uns com os outros gerando faíscas coloridas."
+                    }
+                  ],
+                  "explanation": "<strong>Mecanismo de Luminescência:</strong><br/><br/>1. <strong>Absorção (Salto Quântico):</strong> O calor da pólvora fornece energia. Os elétrons absorvem essa energia e saltam de uma camada interna (menos energia) para uma externa (mais energia). O átomo fica <mark>excitado</mark>.<br/><br/>2. <strong>Emissão (Retorno):</strong> O estado excitado é instável. O elétron retorna bruscamente para sua camada original. A diferença de energia entre as camadas é liberada na forma de uma onda eletromagnética: <mark>Luz (Fóton)</mark>.<br/><br/>3. <strong>Cor Específica:</strong> Cada elemento tem distâncias únicas entre as camadas, logo, emite uma cor (comprimento de onda) única."
+                },
+                {
+                  "id": "q1-3-hard",
+                  "text": "[DESAFIO] Considere o isótopo do Carbono-14 (¹⁴C), utilizado na datação de fósseis. Sabendo que o número atômico do Carbono é 6, determine o número de prótons, nêutrons e elétrons em um átomo neutro de ¹⁴C e explique o que o diferencia do Carbono-12 (¹²C).",
+                  "context": "A identidade de um elemento (seu CPF) é o número de prótons (Z). A massa (A) é a soma do núcleo (prótons + nêutrons).",
+                  "hint": "DICA AVANÇADA: Z = 6 (dado no enunciado). Em átomo neutro, prótons = elétrons. A massa (o número em cima, 14) é P + N. Use isso para achar N. Isótopos são 'irmãos' do mesmo elemento: mesmo DNA (prótons), mas pesos diferentes (nêutrons).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "6 prótons, 6 elétrons, 8 nêutrons; Diferem pelo número de nêutrons.",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "6 prótons, 6 elétrons, 6 nêutrons; Diferem pelo número de elétrons."
+                    },
+                    {
+                      "id": "c",
+                      "text": "14 prótons, 14 elétrons, 6 nêutrons; Diferem pela massa."
+                    },
+                    {
+                      "id": "d",
+                      "text": "8 prótons, 6 elétrons, 6 nêutrons; Diferem pelo número atômico."
+                    }
+                  ],
+                  "explanation": "<strong>Estrutura do ¹⁴C:</strong><br/><br/>1. <strong>Prótons (Z):</strong> O número atômico do Carbono é 6. Logo, <mark>P = 6</mark>.<br/>2. <strong>Elétrons (e⁻):</strong> Como é neutro, cargas positivas igualam as negativas. <mark>E = 6</mark>.<br/>3. <strong>Nêutrons (N):</strong> Massa (A) = P + N. <br/>14 = 6 + N → N = 14 - 6 = <mark>8 nêutrons</mark>.<br/><br/><strong>Diferença para o ¹²C:</strong> O Carbono-12 tem massa 12 (6 prótons + 6 nêutrons). A diferença é apenas o número de <mark>nêutrons</mark> (isótopos)."
+                },
+                {
+                  "id": "q1-4-hard",
+                  "text": "[DESAFIO] O modelo atômico de Dalton, proposto no início do século XIX, foi o primeiro a ter base científica. Embora superado, ele introduziu conceitos cruciais. Qual das alternativas abaixo descreve corretamente uma das principais postulações de Dalton e sua limitação à luz do conhecimento atual?",
+                  "context": "Dalton imaginava o átomo como uma bola de bilhar: maciça, indivisível e indestrutível. Hoje sabemos que o átomo tem 'peças' menores dentro dele.",
+                  "hint": "DICA AVANÇADA: Pense na 'Bola de Bilhar'. Dalton dizia que nada era menor que o átomo. Mas depois descobrimos elétrons, prótons... O que isso diz sobre a 'indivisibilidade'?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Átomos são esferas maciças e indivisíveis; Limitação: Descoberta das partículas subatômicas.",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "Átomos possuem um núcleo denso e positivo; Limitação: Não explicava a estabilidade do elétron."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Átomos são compostos por 'pudim de passas'; Limitação: Experimento de Rutherford."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Átomos de elementos diferentes têm a mesma massa; Limitação: Isótopos."
+                    }
+                  ],
+                  "explanation": "<strong>Modelo de Dalton (1808):</strong><br/><br/>1. <strong>Postulado:</strong> Dalton afirmou que o átomo era a menor parte da matéria, uma esfera <mark>maciça, indivisível e indestrutível</mark> (Modelo da Bola de Bilhar).<br/><br/>2. <strong>Limitação Atual:</strong> Com a descoberta do elétron (Thomson) e posteriormente do núcleo (Rutherford), provou-se que o átomo <mark>é divisível</mark> em partículas subatômicas (prótons, nêutrons, elétrons)."
+                },
+                {
+                  "id": "q1-5-hard",
+                  "text": "[DESAFIO] J.J. Thomson, ao realizar experimentos com tubos de raios catódicos, descobriu a primeira partícula subatômica. Essa descoberta levou à proposição de um novo modelo atômico. Qual foi a partícula descoberta e qual a característica central do modelo de Thomson?",
+                  "context": "Thomson viu que saíam raios negativos do átomo. Se o átomo é neutro, mas tem coisas negativas dentro, ele precisa ter uma massa positiva para compensar.",
+                  "hint": "DICA AVANÇADA: Raios catódicos são atraídos pelo polo positivo, logo são negativos. O modelo de Thomson é conhecido por um doce inglês (ou panetone). Uma massa positiva com 'passas' negativas incrustadas.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Próton; Modelo do Sistema Solar."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Elétron; Modelo do Pudim de Passas.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Nêutron; Modelo da Bola de Bilhar."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Elétron; Modelo das Órbitas Estacionárias."
+                    }
+                  ],
+                  "explanation": "<strong>Descoberta de Thomson (1897):</strong><br/><br/>1. <strong>Partícula:</strong> Os raios catódicos eram feixes de partículas com carga negativa e massa muito pequena: os <mark>elétrons</mark>.<br/><br/>2. <strong>Modelo:</strong> Para explicar a neutralidade do átomo, Thomson propôs que o átomo seria uma esfera de carga positiva fluida, onde os elétrons estariam incrustados como passas em um pudim (<mark>Modelo do Pudim de Passas</mark>)."
+                },
+                {
+                  "id": "q1-6-hard",
+                  "text": "[DESAFIO] O experimento de Rutherford, bombardeando uma fina lâmina de ouro com partículas alfa (positivas), revelou que a maior parte do átomo é espaço vazio. O que aconteceu com a minoria das partículas alfa que colidiu com o centro do átomo, e o que isso provou?",
+                  "context": "Se o átomo fosse maciço (Dalton) ou um pudim mole (Thomson), as partículas alfa passariam direto ou desviariam pouco. Mas algumas bateram e voltaram, como se tivessem atingido um muro de concreto.",
+                  "hint": "DICA AVANÇADA: Partículas alfa são positivas. O núcleo também é positivo. Positivo com positivo se repele. Se a partícula bateu e voltou, ela encontrou algo muito denso e de mesma carga.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Atravessaram sem desvio; Provou que o átomo é neutro."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Foram absorvidas; Provou a existência de nêutrons."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Sofreram grande desvio ou ricochetearam; Provou a existência de um núcleo denso e positivo.",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "Desviaram levemente; Provou que os elétrons orbitam o núcleo."
+                    }
+                  ],
+                  "explanation": "<strong>Experimento de Rutherford (1911):</strong><br/><br/>1. <strong>Observação:</strong> A maioria das partículas passou direto (o átomo é vazio). Porém, uma pequena fração (1 em 20.000) bateu e voltou ou desviou bruscamente.<br/><br/>2. <strong>Conclusão:</strong> Toda a massa e a carga positiva do átomo estão concentradas em uma região minúscula e densa no centro: o <mark>Núcleo Atômico</mark>. A repulsão elétrica entre o núcleo (+) e a partícula alfa (+) causou o desvio."
+                },
+                {
+                  "id": "q1-7-hard",
+                  "text": "[DESAFIO] Comparando os isótopos, isóbaros e isótonos, qual é a relação correta entre os átomos A (Z=20, A=40) e B (Z=19, A=40)?",
+                  "context": "Z = Número Atômico (Prótons). A = Número de Massa. N = Nêutrons (A - Z).<br/>Isóto<strong>P</strong>os: Mesmo P.<br/>Isób<strong>A</strong>ros: Mesmo A.<br/>Isóto<strong>N</strong>os: Mesmo N.",
+                  "hint": "DICA AVANÇADA: Olhe para os números dados. Átomo A tem Massa 40. Átomo B tem Massa 40. Eles têm o mesmo 'A'. Qual o nome dessa relação?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "São Isótopos."
+                    },
+                    {
+                      "id": "b",
+                      "text": "São Isótonos."
+                    },
+                    {
+                      "id": "c",
+                      "text": "São Isóbaros.",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "São Isoeletrônicos."
+                    }
+                  ],
+                  "explanation": "<strong>Classificação Atômica:</strong><br/><br/>1. <strong>Análise de A:</strong> Z=20, A=40.<br/>2. <strong>Análise de B:</strong> Z=19, A=40.<br/><br/>3. <strong>Comparação:</strong> Eles têm números atômicos diferentes (elementos diferentes), mas possuem o mesmo Número de Massa (A = 40).<br/>Logo, são <mark>Isóbaros</mark> (iso = igual, baros = peso/massa)."
+                },
+                {
+                  "id": "q1-8-hard",
+                  "text": "[DESAFIO] Na Tabela Periódica, a eletronegatividade é uma propriedade periódica fundamental que indica a tendência de um átomo em atrair elétrons em uma ligação química. Como essa propriedade varia ao longo de um período (linha horizontal) e de um grupo (coluna vertical)?",
+                  "context": "Eletronegatividade é a 'fome' por elétrons. O Flúor é o elemento mais 'fominha'. O Frâncio é o menos. Onde eles estão na tabela?",
+                  "hint": "DICA AVANÇADA: Lembre da frase: 'Fui Ontem No Clube, Briguei I Saí Correndo Para o Hospital'. O F (Flúor) é o rei, está no canto superior direito. O raio atômico é o oposto: quanto menor o átomo, mais perto o núcleo está da borda, mais forte ele puxa.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Aumenta da esquerda para a direita; Aumenta de cima para baixo."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Diminui da esquerda para a direita; Aumenta de baixo para cima."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Aumenta da esquerda para a direita; Aumenta de baixo para cima.",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "Permanece constante no período; Diminui no grupo."
+                    }
+                  ],
+                  "explanation": "<strong>Tendência da Eletronegatividade:</strong><br/><br/>1. <strong>No Período (→):</strong> O número atômico aumenta, a carga nuclear aumenta e o raio diminui. O núcleo atrai os elétrons com mais força. Logo, a eletronegatividade <mark>aumenta</mark>.<br/><br/>2. <strong>No Grupo (↑):</strong> Ao subir, o número de camadas diminui. O elétron fica mais perto do núcleo (menor raio/blindagem). A atração é maior. Logo, a eletronegatividade <mark>aumenta de baixo para cima</mark>.<br/><br/>Resumo: Cresce em direção ao Flúor (Canto Superior Direito)."
+                },
+                {
+                  "id": "q1-9-hard",
+                  "text": "[DESAFIO] O Raio Atômico é a distância do núcleo até a camada de valência. Por que o raio atômico aumenta ao descermos em um grupo da Tabela Periódica, mesmo com o aumento do número de prótons (que atraem os elétrons)?",
+                  "context": "Imagine o átomo como uma cebola. Cada linha da tabela adiciona uma camada na cebola. O que acontece com o tamanho da cebola quando você põe mais camadas?",
+                  "hint": "DICA AVANÇADA: Descer no grupo significa mudar de período (K, L, M, N...). Cada período é uma nova 'casca' eletrônica. O efeito de adicionar uma casca inteira supera o efeito de ter mais prótons puxando.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Porque a eletronegatividade diminui."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Porque o número de níveis de energia (camadas) aumenta.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Porque a repulsão entre os prótons expande o núcleo."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Porque a massa atômica aumenta."
+                    }
+                  ],
+                  "explanation": "<strong>Variação do Raio Atômico:</strong><br/><br/>Ao descer em um grupo (família), cada elemento adiciona uma nova camada eletrônica (nível de energia) completa ao redor do núcleo. Esse aumento no número de camadas (<mark>efeito de blindagem</mark>) afasta os elétrons de valência do núcleo, aumentando significativamente o tamanho do átomo, superando a atração extra causada pelo aumento da carga nuclear."
+                },
+                {
+                  "id": "q1-10-hard",
+                  "text": "[DESAFIO] A Lei de Proust, ou Lei das Proporções Definidas, afirma que uma substância química composta é sempre formada pelos mesmos elementos combinados na mesma proporção em massa. Se 12g de Carbono reagem com 32g de Oxigênio para formar CO₂, quanto de Oxigênio seria necessário para reagir completamente com 6g de Carbono?",
+                  "context": "É como uma receita de bolo fixa. Se para 1 bolo uso 3 ovos, para meio bolo uso quantos ovos? A proporção C:O é fixa.",
+                  "hint": "DICA AVANÇADA: Analise a proporção inicial: 12g C está para 32g O. <br/>Agora você tem 6g C. Isso é metade de 12g. <br/>Logo, você precisa de metade do Oxigênio também.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "32g"
+                    },
+                    {
+                      "id": "b",
+                      "text": "16g",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "8g"
+                    },
+                    {
+                      "id": "d",
+                      "text": "64g"
+                    }
+                  ],
+                  "explanation": "<strong>Lei de Proust (Proporcionalidade):</strong><br/><br/>1. <strong>Proporção Inicial:</strong> 12g Carbono reagem com 32g Oxigênio.<br/><br/>2. <strong>Nova Situação:</strong> Temos 6g de Carbono.<br/>Observe que 6g é a <mark>metade</mark> de 12g (dividiu por 2).<br/><br/>3. <strong>Conclusão:</strong> Para manter a proporção definida, a massa de Oxigênio também deve ser dividida por 2.<br/>32g / 2 = <mark>16g de Oxigênio</mark>."
+                },
+                {
+                  "id": "q1-11-hard",
+                  "text": "[DESAFIO] Qual a distribuição eletrônica correta (Diagrama de Linus Pauling) para o íon Ferro III (Fe³⁺)? Dado: Número atômico do Ferro (Fe) = 26.",
+                  "context": "Cuidado! Primeiro faça a distribuição do átomo neutro. DEPOIS retire os elétrons. De onde tiramos os elétrons? Da camada mais externa (valência) ou da mais energética?",
+                  "hint": "DICA AVANÇADA: 1. Distribua 26 elétrons: 1s2 2s2 2p6 3s2 3p6 4s2 3d6. <br/>2. Identifique a camada de valência (a mais longe do núcleo, maior número). É a 4s. <br/>3. O íon é +3, então perdeu 3 elétrons. Tire 2 da 4s. Falta tirar 1. Tire do 3d.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d³"
+                    },
+                    {
+                      "id": "c",
+                      "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s²"
+                    },
+                    {
+                      "id": "d",
+                      "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶"
+                    }
+                  ],
+                  "explanation": "<strong>Distribuição Eletrônica de Íons:</strong><br/><br/>1. <strong>Ferro Neutro (Z=26):</strong> 1s² 2s² 2p⁶ 3s² 3p⁶ <mark>4s²</mark> 3d⁶.<br/>A camada de valência (mais externa) é a 4, mas o subnível mais energético é o 3d.<br/><br/>2. <strong>Formação do Fe³⁺:</strong> Devemos remover 3 elétrons, começando SEMPRE pela camada de valência (a mais externa).<br/>- Removemos os 2 elétrons de 4s.<br/>- Removemos mais 1 elétron de 3d (ficando 3d⁵).<br/><br/>3. <strong>Resultado:</strong> 1s² 2s² 2p⁶ 3s² 3p⁶ <mark>3d⁵</mark>."
+                },
+                {
+                  "id": "q1-12-hard",
+                  "text": "[DESAFIO] O Princípio da Exclusão de Pauli estabelece uma regra fundamental para os elétrons em um orbital. O que esse princípio afirma?",
+                  "context": "Imagine um quarto (orbital) com beliches. Cada cama só cabe uma pessoa. Mas no orbital cabem dois elétrons. Como eles se acomodam sem brigar?",
+                  "hint": "DICA AVANÇADA: Pauli diz que dois elétrons no mesmo átomo não podem ter a mesma 'identidade' (os 4 números quânticos iguais). Se eles estão no mesmo quarto (n, l, m iguais), o que precisa ser diferente? O giro (spin).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "É impossível determinar simultaneamente a posição e a velocidade de um elétron."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Em um mesmo orbital, podem existir no máximo dois elétrons com spins opostos.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Os elétrons preenchem os orbitais de menor energia primeiro."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Um orbital deve receber um elétron de cada vez antes de emparelhar."
+                    }
+                  ],
+                  "explanation": "<strong>Princípio da Exclusão de Pauli:</strong><br/><br/>Afirma que dois férmions (como elétrons) não podem ocupar o mesmo estado quântico simultaneamente. Na prática, isso significa que:<br/>1. Um orbital comporta no máximo <mark>dois elétrons</mark>.<br/>2. Esses elétrons devem ter <mark>spins opostos</mark> (↑↓) para que seus campos magnéticos não se repelem totalmente."
+                }
+              ],
+              "type": "hard",
+              "unlockDelayHours": 15
+            }
+          ]
+        },
+        {
+          "id": "q-lvl2",
+          "title": "Nível 2: Estequiometria Avançada",
+          "description": "Reagente Limitante, Pureza e Rendimento",
+          "introMessage": "Você está prestes a iniciar o módulo Nível 2: Estequiometria Avançada. Respire fundo. A Fase 1 foca na construção da base. A Fase 2 exigirá tudo o que você aprendeu.",
+          "phases": [
+            {
+              "id": "q-lvl2-p1",
+              "title": "Fase 1: Conceitos Fundamentais",
+              "description": "Domine a base antes de avançar.",
+              "questions": [
+                {
+                  "id": "q2-1",
+                  "text": "Na produção industrial de amônia (Processo Haber-Bosch), a reação é: N₂ + 3H₂ → 2NH₃. Se misturarmos 5 mols de Nitrogênio (N₂) com 12 mols de Hidrogênio (H₂), qual será o reagente limitante e quantos mols de amônia (NH₃) serão efetivamente produzidos?",
+                  "context": "Uma receita de bolo pede 1 farinha e 3 ovos. Se você tem 5 farinhas e 12 ovos, o que acaba primeiro? A farinha ou os ovos? Quem acaba primeiro limita quantos bolos você pode fazer.",
+                  "hint": "1. Monte a proporção estequiométrica: 1 mol N₂ precisa de 3 mols H₂. <br/>2. Teste seus ingredientes: Para usar seus 5 mols de N₂, você precisaria de 5 * 3 = 15 mols de H₂. Você tem 15? Não, só tem 12. <br/>3. Logo, quem vai faltar? Esse é o limitante. Use ele para calcular o produto.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Limitante: N₂; Produz 10 mols de NH₃."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Limitante: H₂; Produz 8 mols de NH₃.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Limitante: H₂; Produz 12 mols de NH₃."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Não há limitante, reagem na proporção exata."
+                    }
+                  ],
+                  "explanation": "<strong>Passo a Passo:</strong><br/><br/>1. <strong>Proporção Teórica:</strong> 1 N₂ : 3 H₂ : 2 NH₃.<br/>2. <strong>Teste do Limitante:</strong><br/>- Se usarmos todo o N₂ (5 mols), precisamos de 3x mais H₂ = 15 mols. Temos apenas 12. Faltou H₂! Logo, <mark>H₂ é o Limitante</mark>.<br/><br/>3. <strong>Cálculo do Produto:</strong> Devemos usar o limitante (H₂) para o cálculo.<br/>- A relação é 3 H₂ → 2 NH₃.<br/>- Regra de três: <br/>  3 mols H₂ --- 2 mols NH₃<br/>  12 mols H₂ --- X<br/>  3X = 24 → X = <mark>8 mols de NH₃</mark>."
+                },
+                {
+                  "id": "q2-2",
+                  "text": "Uma amostra de 200g de calcário contém 80% de pureza em Carbonato de Cálcio (CaCO₃). Ao reagir essa amostra com excesso de ácido clorídrico, qual a massa de CaCO₃ que efetivamente participará da reação? (Não é necessário calcular o produto, apenas a massa reagente real).",
+                  "context": "Imagine que você comprou 200g de areia misturada com ouro. Só o ouro reage. A 'pureza' diz quanto de ouro tem ali. O resto é lixo (impureza) e não entra na conta química.",
+                  "hint": "O problema diz que dos 200g totais, apenas 80% é o composto químico CaCO₃. O resto é pedra inútil. Calcule 80% de 200g. É só essa massa que você usaria numa estequiometria.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "200g"
+                    },
+                    {
+                      "id": "b",
+                      "text": "160g",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "40g"
+                    },
+                    {
+                      "id": "d",
+                      "text": "180g"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Pureza:</strong><br/><br/>A massa total da amostra é 200g (bruta).<br/>A pureza é 80%. Isso significa que apenas 80% da massa é CaCO₃ real.<br/><br/>Massa Real = 200g * 0,80<br/>Massa Real = <mark>160g</mark>.<br/><br/>Os outros 40g são impurezas inertes que devem ser ignoradas nos cálculos estequiométricos."
+                },
+                {
+                  "id": "q2-3",
+                  "text": "O balanceamento de equações químicas é essencial para respeitar a Lei de Lavoisier. Considere a reação de combustão completa do propano (C₃H₈): C₃H₈ + O₂ → CO₂ + H₂O. Quais são os coeficientes estequiométricos inteiros e menores possíveis para balancear essa equação?",
+                  "context": "Balancear é garantir que o número de átomos de cada elemento seja igual nos dois lados da seta. Comece pelos metais (não tem), depois ametais (C), depois Hidrogênio, e por último o Oxigênio (regra do MACHO).",
+                  "hint": "1. Carbono: Tem 3 na esquerda (C3). Precisa de 3 na direita (3 CO2). <br/>2. Hidrogênio: Tem 8 na esquerda (H8). Precisa de 8 na direita. Como a água é H2O, multiplique por 4 (4 H2O). <br/>3. Oxigênio: Conte o total na direita agora (3*2 do CO2 + 4*1 da água) e ajuste o O2 da esquerda.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "1, 3, 3, 4"
+                    },
+                    {
+                      "id": "b",
+                      "text": "1, 5, 3, 4",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "2, 10, 6, 8"
+                    },
+                    {
+                      "id": "d",
+                      "text": "1, 4, 3, 2"
+                    }
+                  ],
+                  "explanation": "<strong>Balanceamento Passo a Passo:</strong><br/><br/>1. <strong>Carbono:</strong> C₃H₈ → 3 CO₂ (3 C de cada lado).<br/>2. <strong>Hidrogênio:</strong> C₃H₈ → 4 H₂O (8 H de cada lado).<br/>3. <strong>Oxigênio:</strong><br/>   - Produtos: (3 × 2) + (4 × 1) = 6 + 4 = 10 átomos de O.<br/>   - Reagentes: Precisamos de 10 átomos. Como temos O₂, o coeficiente é 5 (5 × 2 = 10).<br/><br/>Coeficientes: <mark>1, 5, 3, 4</mark>."
+                },
+                {
+                  "id": "q2-4",
+                  "text": "A massa molar é a massa de um mol de substância. Sabendo que as massas atômicas são: H=1, S=32, O=16, qual é a massa molar do Ácido Sulfúrico (H₂SO₄)?",
+                  "context": "Imagine que você vai pesar uma molécula gigante. Ela é feita de 2 peças de H, 1 peça de S e 4 peças de O. Some o peso de todas as peças.",
+                  "hint": "Fórmula: H2SO4. <br/>H: 2 vezes 1. <br/>S: 1 vez 32. <br/>O: 4 vezes 16. <br/>Some tudo.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "49 g/mol"
+                    },
+                    {
+                      "id": "b",
+                      "text": "98 g/mol",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "94 g/mol"
+                    },
+                    {
+                      "id": "d",
+                      "text": "100 g/mol"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo da Massa Molar:</strong><br/><br/>H₂SO₄:<br/>- Hidrogênio: 2 átomos × 1g = 2g<br/>- Enxofre: 1 átomo × 32g = 32g<br/>- Oxigênio: 4 átomos × 16g = 64g<br/><br/>Total: 2 + 32 + 64 = <mark>98 g/mol</mark>."
+                },
+                {
+                  "id": "q2-5",
+                  "text": "A Constante de Avogadro (6,02 x 10²³) representa o número de partículas em um mol. Se você tiver 0,5 mol de moléculas de água (H₂O), quantas moléculas você tem?",
+                  "context": "Mol é como uma 'dúzia', só que uma dúzia muito grande. 1 mol = 6,02 x 10²³. Meio mol é meia dúzia.",
+                  "hint": "Se 1 mol tem 6 x 10²³, quanto tem a metade disso? Divida o número por 2. Mantenha a potência de 10 se possível.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "3,01 x 10²³ moléculas",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "12,04 x 10²³ moléculas"
+                    },
+                    {
+                      "id": "c",
+                      "text": "6,02 x 10²³ moléculas"
+                    },
+                    {
+                      "id": "d",
+                      "text": "1,50 x 10²³ moléculas"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo com Avogadro:</strong><br/><br/>1 mol = 6,02 x 10²³ moléculas.<br/>0,5 mol = Metade de 1 mol.<br/><br/>0,5 × 6,02 x 10²³ = <mark>3,01 x 10²³ moléculas</mark>."
+                },
+                {
+                  "id": "q2-6",
+                  "text": "Dada a reação: 2 H₂ + O₂ → 2 H₂O. Qual a massa de água produzida a partir da reação completa de 4g de Hidrogênio (H₂)? (Massas: H=1, O=16).",
+                  "context": "Estequiometria Massa-Massa. Primeiro ache a proporção em mols, depois passe para gramas.",
+                  "hint": "1. Ache a massa molar do H2 (2g/mol) e da H2O (18g/mol). <br/>2. A reação diz: 2 mols de H2 produzem 2 mols de H2O. Ou seja, 1 mol de H2 produz 1 mol de H2O. <br/>3. Quantos mols são 4g de H2? (4g / 2g/mol = 2 mols). <br/>4. Se reagiram 2 mols de H2, formam-se 2 mols de H2O. Qual a massa de 2 mols de H2O?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "18g"
+                    },
+                    {
+                      "id": "b",
+                      "text": "36g",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "4g"
+                    },
+                    {
+                      "id": "d",
+                      "text": "32g"
+                    }
+                  ],
+                  "explanation": "<strong>Estequiometria:</strong><br/><br/>1. <strong>Massa Molar:</strong> H₂ = 2g/mol; H₂O = 18g/mol.<br/>2. <strong>Proporção da Reação:</strong><br/>   2 mols H₂ (2 × 2g = 4g) -----produzem----> 2 mols H₂O (2 × 18g = 36g).<br/><br/>3. <strong>Conclusão Direta:</strong><br/>   Como a reação já usa 4g de H₂ na proporção estequiométrica, a massa produzida é diretamente <mark>36g de H₂O</mark>."
+                },
+                {
+                  "id": "q2-7",
+                  "text": "Nas CNTP (Condições Normais de Temperatura e Pressão), 1 mol de qualquer gás ocupa 22,4 Litros. Qual volume de CO₂ é liberado na decomposição de 0,5 mol de CaCO₃? (Reação: CaCO₃ → CaO + CO₂).",
+                  "context": "A reação é 1 para 1. 1 mol de CaCO3 gera 1 mol de CO2.",
+                  "hint": "1. Veja a estequiometria: 1 CaCO3 gera 1 CO2. <br/>2. Se você tem 0,5 mol de CaCO3, vai gerar 0,5 mol de CO2. <br/>3. Quanto volume ocupa 0,5 mol de gás nas CNTP? (Metade de 22,4L).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "11,2 L",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "22,4 L"
+                    },
+                    {
+                      "id": "c",
+                      "text": "44,8 L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "5,6 L"
+                    }
+                  ],
+                  "explanation": "<strong>Volume Molar:</strong><br/><br/>1. <strong>Reação:</strong> 1 mol CaCO₃ → 1 mol CO₂.<br/>2. <strong>Proporção:</strong> Se temos 0,5 mol de CaCO₃, produziremos 0,5 mol de CO₂.<br/>3. <strong>Volume:</strong><br/>   1 mol ocupa 22,4 L.<br/>   0,5 mol ocupa X.<br/>   X = 22,4 / 2 = <mark>11,2 Litros</mark>."
+                },
+                {
+                  "id": "q2-8",
+                  "text": "Em uma reação com reagente limitante, por que não podemos usar a massa do reagente em excesso para calcular a quantidade de produto formado?",
+                  "context": "Se você tem 10 pães e 1 salsicha, quantos cachorros-quentes você faz? 1. Os 9 pães sobrando não viram cachorro-quente. Eles são o excesso.",
+                  "hint": "O produto só é formado enquanto houver TODOS os reagentes. Quando o limitante acaba, a reação para. O excesso fica lá, sem reagir. Se você calcular usando o excesso, vai achar que produziu mais do que realmente foi possível.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Porque o reagente em excesso diminui o rendimento da reação."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Porque parte do reagente em excesso não reage, o que levaria a um cálculo superestimado do produto.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Porque o reagente em excesso evapora."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Porque a massa do excesso não obedece à Lei de Lavoisier."
+                    }
+                  ],
+                  "explanation": "<strong>Conceito de Limitante:</strong><br/><br/>A reação química cessa assim que o <mark>reagente limitante</mark> é totalmente consumido. O reagente em excesso sobra no recipiente sem se transformar em produto. Se usássemos a massa total do excesso para o cálculo, estaríamos assumindo que ele reagiu todo, o que é falso, resultando em um valor de produto <mark>maior que o real</mark>."
+                },
+                {
+                  "id": "q2-9",
+                  "text": "O rendimento de uma reação química nem sempre é 100%. Se a teoria prevê a formação de 50g de produto, mas na prática obtivemos apenas 40g, qual foi o rendimento percentual dessa reação?",
+                  "context": "Rendimento é a nota da prova. A prova valia 50 (teórico). Você tirou 40 (real). Qual sua porcentagem?",
+                  "hint": "Divida o que você obteve (Real) pelo que deveria ter obtido (Teórico) e multiplique por 100. <br/>40 dividido por 50.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "90%"
+                    },
+                    {
+                      "id": "b",
+                      "text": "80%",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "75%"
+                    },
+                    {
+                      "id": "d",
+                      "text": "20%"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Rendimento:</strong><br/><br/>Rendimento = (Massa Real / Massa Teórica) × 100%<br/>R = (40g / 50g) × 100%<br/>R = 0,8 × 100% = <mark>80%</mark>."
+                },
+                {
+                  "id": "q2-10",
+                  "text": "Uma amostra de 100g de minério de ferro contém impurezas. A análise revelou que apenas 70g eram de Ferro puro. Qual a pureza desse minério?",
+                  "context": "Pureza é a parte boa dividida pelo todo.",
+                  "hint": "Parte boa: 70g. Todo: 100g. Qual a porcentagem?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "30%"
+                    },
+                    {
+                      "id": "b",
+                      "text": "70%",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "100%"
+                    },
+                    {
+                      "id": "d",
+                      "text": "140%"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Pureza:</strong><br/><br/>Pureza = (Massa Pura / Massa Total) × 100%<br/>P = (70g / 100g) × 100%<br/>P = <mark>70%</mark>."
+                },
+                {
+                  "id": "q2-11",
+                  "text": "A fórmula mínima indica a menor proporção inteira de átomos em um composto, enquanto a fórmula molecular indica o número real. Se a fórmula mínima de um composto é CH₂O e sua massa molar é 180 g/mol, qual é sua fórmula molecular? (Massas: C=12, H=1, O=16).",
+                  "context": "Primeiro ache quanto pesa o 'tijolinho' CH2O. Depois veja quantos tijolinhos cabem na massa total de 180g.",
+                  "hint": "1. Massa do CH2O: 12 + (2*1) + 16 = 30 g/mol. <br/>2. Massa total do composto: 180 g/mol. <br/>3. Quantas vezes 30 cabe em 180? (180 / 30 = 6). <br/>4. Multiplique a fórmula CH2O por 6.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "C₆H₁₂O₆",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "C₃H₆O₃"
+                    },
+                    {
+                      "id": "c",
+                      "text": "C₅H₁₀O₅"
+                    },
+                    {
+                      "id": "d",
+                      "text": "C₁₂H₂₄O₁₂"
+                    }
+                  ],
+                  "explanation": "<strong>Determinação da Fórmula Molecular:</strong><br/><br/>1. <strong>Massa da Fórmula Mínima (CH₂O):</strong><br/>   12 + 2(1) + 16 = 30 g/mol.<br/><br/>2. <strong>Fator Multiplicativo (n):</strong><br/>   n = Massa Molar Real / Massa Mínima<br/>   n = 180 / 30 = 6.<br/><br/>3. <strong>Fórmula Molecular:</strong><br/>   Multiplicamos os índices por 6: (CH₂O)₆ → <mark>C₆H₁₂O₆</mark> (Glicose)."
+                },
+                {
+                  "id": "q2-12",
+                  "text": "Na análise de combustão de um hidrocarboneto (CxHy), todo o Carbono vira CO₂ e todo o Hidrogênio vira H₂O. Se a queima produziu muito CO₂ e pouca água, o que isso sugere sobre a proporção C:H no composto original?",
+                  "context": "CO2 vem do Carbono. H2O vem do Hidrogênio.",
+                  "hint": "Se tem muito CO2, tinha muito Carbono. Se tem pouca água, tinha pouco Hidrogênio. A razão C/H é alta ou baixa?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "O composto tem alta porcentagem de Carbono em relação ao Hidrogênio.",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "O composto é muito rico em Hidrogênio."
+                    },
+                    {
+                      "id": "c",
+                      "text": "O composto contém oxigênio em sua estrutura."
+                    },
+                    {
+                      "id": "d",
+                      "text": "A reação foi incompleta."
+                    }
+                  ],
+                  "explanation": "<strong>Análise de Combustão:</strong><br/><br/>A quantidade de CO₂ formada é diretamente proporcional à quantidade de Carbono no combustível. A quantidade de H₂O é proporcional ao Hidrogênio. Se formou muito CO₂ e pouca água, significa que a proporção de Carbono para Hidrogênio na molécula original é <mark>alta</mark> (ex: benzeno C₆H₆ vs metano CH₄)."
+                }
+              ],
+              "type": "standard"
+            },
+            {
+              "id": "q-lvl2-p2",
+              "title": "Fase 2: Aprofundamento Crítico",
+              "description": "Questões complexas com cronômetro de desbloqueio.",
+              "questions": [
+                {
+                  "id": "q2-1-hard",
+                  "text": "[DESAFIO] Na produção industrial de amônia (Processo Haber-Bosch), a reação é: N₂ + 3H₂ → 2NH₃. Se misturarmos 5 mols de Nitrogênio (N₂) com 12 mols de Hidrogênio (H₂), qual será o reagente limitante e quantos mols de amônia (NH₃) serão efetivamente produzidos?",
+                  "context": "Uma receita de bolo pede 1 farinha e 3 ovos. Se você tem 5 farinhas e 12 ovos, o que acaba primeiro? A farinha ou os ovos? Quem acaba primeiro limita quantos bolos você pode fazer.",
+                  "hint": "DICA AVANÇADA: 1. Monte a proporção estequiométrica: 1 mol N₂ precisa de 3 mols H₂. <br/>2. Teste seus ingredientes: Para usar seus 5 mols de N₂, você precisaria de 5 * 3 = 15 mols de H₂. Você tem 15? Não, só tem 12. <br/>3. Logo, quem vai faltar? Esse é o limitante. Use ele para calcular o produto.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Limitante: N₂; Produz 10 mols de NH₃."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Limitante: H₂; Produz 8 mols de NH₃.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Limitante: H₂; Produz 12 mols de NH₃."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Não há limitante, reagem na proporção exata."
+                    }
+                  ],
+                  "explanation": "<strong>Passo a Passo:</strong><br/><br/>1. <strong>Proporção Teórica:</strong> 1 N₂ : 3 H₂ : 2 NH₃.<br/>2. <strong>Teste do Limitante:</strong><br/>- Se usarmos todo o N₂ (5 mols), precisamos de 3x mais H₂ = 15 mols. Temos apenas 12. Faltou H₂! Logo, <mark>H₂ é o Limitante</mark>.<br/><br/>3. <strong>Cálculo do Produto:</strong> Devemos usar o limitante (H₂) para o cálculo.<br/>- A relação é 3 H₂ → 2 NH₃.<br/>- Regra de três: <br/>  3 mols H₂ --- 2 mols NH₃<br/>  12 mols H₂ --- X<br/>  3X = 24 → X = <mark>8 mols de NH₃</mark>."
+                },
+                {
+                  "id": "q2-2-hard",
+                  "text": "[DESAFIO] Uma amostra de 200g de calcário contém 80% de pureza em Carbonato de Cálcio (CaCO₃). Ao reagir essa amostra com excesso de ácido clorídrico, qual a massa de CaCO₃ que efetivamente participará da reação? (Não é necessário calcular o produto, apenas a massa reagente real).",
+                  "context": "Imagine que você comprou 200g de areia misturada com ouro. Só o ouro reage. A 'pureza' diz quanto de ouro tem ali. O resto é lixo (impureza) e não entra na conta química.",
+                  "hint": "DICA AVANÇADA: O problema diz que dos 200g totais, apenas 80% é o composto químico CaCO₃. O resto é pedra inútil. Calcule 80% de 200g. É só essa massa que você usaria numa estequiometria.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "200g"
+                    },
+                    {
+                      "id": "b",
+                      "text": "160g",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "40g"
+                    },
+                    {
+                      "id": "d",
+                      "text": "180g"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Pureza:</strong><br/><br/>A massa total da amostra é 200g (bruta).<br/>A pureza é 80%. Isso significa que apenas 80% da massa é CaCO₃ real.<br/><br/>Massa Real = 200g * 0,80<br/>Massa Real = <mark>160g</mark>.<br/><br/>Os outros 40g são impurezas inertes que devem ser ignoradas nos cálculos estequiométricos."
+                },
+                {
+                  "id": "q2-3-hard",
+                  "text": "[DESAFIO] O balanceamento de equações químicas é essencial para respeitar a Lei de Lavoisier. Considere a reação de combustão completa do propano (C₃H₈): C₃H₈ + O₂ → CO₂ + H₂O. Quais são os coeficientes estequiométricos inteiros e menores possíveis para balancear essa equação?",
+                  "context": "Balancear é garantir que o número de átomos de cada elemento seja igual nos dois lados da seta. Comece pelos metais (não tem), depois ametais (C), depois Hidrogênio, e por último o Oxigênio (regra do MACHO).",
+                  "hint": "DICA AVANÇADA: 1. Carbono: Tem 3 na esquerda (C3). Precisa de 3 na direita (3 CO2). <br/>2. Hidrogênio: Tem 8 na esquerda (H8). Precisa de 8 na direita. Como a água é H2O, multiplique por 4 (4 H2O). <br/>3. Oxigênio: Conte o total na direita agora (3*2 do CO2 + 4*1 da água) e ajuste o O2 da esquerda.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "1, 3, 3, 4"
+                    },
+                    {
+                      "id": "b",
+                      "text": "1, 5, 3, 4",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "2, 10, 6, 8"
+                    },
+                    {
+                      "id": "d",
+                      "text": "1, 4, 3, 2"
+                    }
+                  ],
+                  "explanation": "<strong>Balanceamento Passo a Passo:</strong><br/><br/>1. <strong>Carbono:</strong> C₃H₈ → 3 CO₂ (3 C de cada lado).<br/>2. <strong>Hidrogênio:</strong> C₃H₈ → 4 H₂O (8 H de cada lado).<br/>3. <strong>Oxigênio:</strong><br/>   - Produtos: (3 × 2) + (4 × 1) = 6 + 4 = 10 átomos de O.<br/>   - Reagentes: Precisamos de 10 átomos. Como temos O₂, o coeficiente é 5 (5 × 2 = 10).<br/><br/>Coeficientes: <mark>1, 5, 3, 4</mark>."
+                },
+                {
+                  "id": "q2-4-hard",
+                  "text": "[DESAFIO] A massa molar é a massa de um mol de substância. Sabendo que as massas atômicas são: H=1, S=32, O=16, qual é a massa molar do Ácido Sulfúrico (H₂SO₄)?",
+                  "context": "Imagine que você vai pesar uma molécula gigante. Ela é feita de 2 peças de H, 1 peça de S e 4 peças de O. Some o peso de todas as peças.",
+                  "hint": "DICA AVANÇADA: Fórmula: H2SO4. <br/>H: 2 vezes 1. <br/>S: 1 vez 32. <br/>O: 4 vezes 16. <br/>Some tudo.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "49 g/mol"
+                    },
+                    {
+                      "id": "b",
+                      "text": "98 g/mol",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "94 g/mol"
+                    },
+                    {
+                      "id": "d",
+                      "text": "100 g/mol"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo da Massa Molar:</strong><br/><br/>H₂SO₄:<br/>- Hidrogênio: 2 átomos × 1g = 2g<br/>- Enxofre: 1 átomo × 32g = 32g<br/>- Oxigênio: 4 átomos × 16g = 64g<br/><br/>Total: 2 + 32 + 64 = <mark>98 g/mol</mark>."
+                },
+                {
+                  "id": "q2-5-hard",
+                  "text": "[DESAFIO] A Constante de Avogadro (6,02 x 10²³) representa o número de partículas em um mol. Se você tiver 0,5 mol de moléculas de água (H₂O), quantas moléculas você tem?",
+                  "context": "Mol é como uma 'dúzia', só que uma dúzia muito grande. 1 mol = 6,02 x 10²³. Meio mol é meia dúzia.",
+                  "hint": "DICA AVANÇADA: Se 1 mol tem 6 x 10²³, quanto tem a metade disso? Divida o número por 2. Mantenha a potência de 10 se possível.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "3,01 x 10²³ moléculas",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "12,04 x 10²³ moléculas"
+                    },
+                    {
+                      "id": "c",
+                      "text": "6,02 x 10²³ moléculas"
+                    },
+                    {
+                      "id": "d",
+                      "text": "1,50 x 10²³ moléculas"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo com Avogadro:</strong><br/><br/>1 mol = 6,02 x 10²³ moléculas.<br/>0,5 mol = Metade de 1 mol.<br/><br/>0,5 × 6,02 x 10²³ = <mark>3,01 x 10²³ moléculas</mark>."
+                },
+                {
+                  "id": "q2-6-hard",
+                  "text": "[DESAFIO] Dada a reação: 2 H₂ + O₂ → 2 H₂O. Qual a massa de água produzida a partir da reação completa de 4g de Hidrogênio (H₂)? (Massas: H=1, O=16).",
+                  "context": "Estequiometria Massa-Massa. Primeiro ache a proporção em mols, depois passe para gramas.",
+                  "hint": "DICA AVANÇADA: 1. Ache a massa molar do H2 (2g/mol) e da H2O (18g/mol). <br/>2. A reação diz: 2 mols de H2 produzem 2 mols de H2O. Ou seja, 1 mol de H2 produz 1 mol de H2O. <br/>3. Quantos mols são 4g de H2? (4g / 2g/mol = 2 mols). <br/>4. Se reagiram 2 mols de H2, formam-se 2 mols de H2O. Qual a massa de 2 mols de H2O?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "18g"
+                    },
+                    {
+                      "id": "b",
+                      "text": "36g",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "4g"
+                    },
+                    {
+                      "id": "d",
+                      "text": "32g"
+                    }
+                  ],
+                  "explanation": "<strong>Estequiometria:</strong><br/><br/>1. <strong>Massa Molar:</strong> H₂ = 2g/mol; H₂O = 18g/mol.<br/>2. <strong>Proporção da Reação:</strong><br/>   2 mols H₂ (2 × 2g = 4g) -----produzem----> 2 mols H₂O (2 × 18g = 36g).<br/><br/>3. <strong>Conclusão Direta:</strong><br/>   Como a reação já usa 4g de H₂ na proporção estequiométrica, a massa produzida é diretamente <mark>36g de H₂O</mark>."
+                },
+                {
+                  "id": "q2-7-hard",
+                  "text": "[DESAFIO] Nas CNTP (Condições Normais de Temperatura e Pressão), 1 mol de qualquer gás ocupa 22,4 Litros. Qual volume de CO₂ é liberado na decomposição de 0,5 mol de CaCO₃? (Reação: CaCO₃ → CaO + CO₂).",
+                  "context": "A reação é 1 para 1. 1 mol de CaCO3 gera 1 mol de CO2.",
+                  "hint": "DICA AVANÇADA: 1. Veja a estequiometria: 1 CaCO3 gera 1 CO2. <br/>2. Se você tem 0,5 mol de CaCO3, vai gerar 0,5 mol de CO2. <br/>3. Quanto volume ocupa 0,5 mol de gás nas CNTP? (Metade de 22,4L).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "11,2 L",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "22,4 L"
+                    },
+                    {
+                      "id": "c",
+                      "text": "44,8 L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "5,6 L"
+                    }
+                  ],
+                  "explanation": "<strong>Volume Molar:</strong><br/><br/>1. <strong>Reação:</strong> 1 mol CaCO₃ → 1 mol CO₂.<br/>2. <strong>Proporção:</strong> Se temos 0,5 mol de CaCO₃, produziremos 0,5 mol de CO₂.<br/>3. <strong>Volume:</strong><br/>   1 mol ocupa 22,4 L.<br/>   0,5 mol ocupa X.<br/>   X = 22,4 / 2 = <mark>11,2 Litros</mark>."
+                },
+                {
+                  "id": "q2-8-hard",
+                  "text": "[DESAFIO] Em uma reação com reagente limitante, por que não podemos usar a massa do reagente em excesso para calcular a quantidade de produto formado?",
+                  "context": "Se você tem 10 pães e 1 salsicha, quantos cachorros-quentes você faz? 1. Os 9 pães sobrando não viram cachorro-quente. Eles são o excesso.",
+                  "hint": "DICA AVANÇADA: O produto só é formado enquanto houver TODOS os reagentes. Quando o limitante acaba, a reação para. O excesso fica lá, sem reagir. Se você calcular usando o excesso, vai achar que produziu mais do que realmente foi possível.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Porque o reagente em excesso diminui o rendimento da reação."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Porque parte do reagente em excesso não reage, o que levaria a um cálculo superestimado do produto.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Porque o reagente em excesso evapora."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Porque a massa do excesso não obedece à Lei de Lavoisier."
+                    }
+                  ],
+                  "explanation": "<strong>Conceito de Limitante:</strong><br/><br/>A reação química cessa assim que o <mark>reagente limitante</mark> é totalmente consumido. O reagente em excesso sobra no recipiente sem se transformar em produto. Se usássemos a massa total do excesso para o cálculo, estaríamos assumindo que ele reagiu todo, o que é falso, resultando em um valor de produto <mark>maior que o real</mark>."
+                },
+                {
+                  "id": "q2-9-hard",
+                  "text": "[DESAFIO] O rendimento de uma reação química nem sempre é 100%. Se a teoria prevê a formação de 50g de produto, mas na prática obtivemos apenas 40g, qual foi o rendimento percentual dessa reação?",
+                  "context": "Rendimento é a nota da prova. A prova valia 50 (teórico). Você tirou 40 (real). Qual sua porcentagem?",
+                  "hint": "DICA AVANÇADA: Divida o que você obteve (Real) pelo que deveria ter obtido (Teórico) e multiplique por 100. <br/>40 dividido por 50.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "90%"
+                    },
+                    {
+                      "id": "b",
+                      "text": "80%",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "75%"
+                    },
+                    {
+                      "id": "d",
+                      "text": "20%"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Rendimento:</strong><br/><br/>Rendimento = (Massa Real / Massa Teórica) × 100%<br/>R = (40g / 50g) × 100%<br/>R = 0,8 × 100% = <mark>80%</mark>."
+                },
+                {
+                  "id": "q2-10-hard",
+                  "text": "[DESAFIO] Uma amostra de 100g de minério de ferro contém impurezas. A análise revelou que apenas 70g eram de Ferro puro. Qual a pureza desse minério?",
+                  "context": "Pureza é a parte boa dividida pelo todo.",
+                  "hint": "DICA AVANÇADA: Parte boa: 70g. Todo: 100g. Qual a porcentagem?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "30%"
+                    },
+                    {
+                      "id": "b",
+                      "text": "70%",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "100%"
+                    },
+                    {
+                      "id": "d",
+                      "text": "140%"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Pureza:</strong><br/><br/>Pureza = (Massa Pura / Massa Total) × 100%<br/>P = (70g / 100g) × 100%<br/>P = <mark>70%</mark>."
+                },
+                {
+                  "id": "q2-11-hard",
+                  "text": "[DESAFIO] A fórmula mínima indica a menor proporção inteira de átomos em um composto, enquanto a fórmula molecular indica o número real. Se a fórmula mínima de um composto é CH₂O e sua massa molar é 180 g/mol, qual é sua fórmula molecular? (Massas: C=12, H=1, O=16).",
+                  "context": "Primeiro ache quanto pesa o 'tijolinho' CH2O. Depois veja quantos tijolinhos cabem na massa total de 180g.",
+                  "hint": "DICA AVANÇADA: 1. Massa do CH2O: 12 + (2*1) + 16 = 30 g/mol. <br/>2. Massa total do composto: 180 g/mol. <br/>3. Quantas vezes 30 cabe em 180? (180 / 30 = 6). <br/>4. Multiplique a fórmula CH2O por 6.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "C₆H₁₂O₆",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "C₃H₆O₃"
+                    },
+                    {
+                      "id": "c",
+                      "text": "C₅H₁₀O₅"
+                    },
+                    {
+                      "id": "d",
+                      "text": "C₁₂H₂₄O₁₂"
+                    }
+                  ],
+                  "explanation": "<strong>Determinação da Fórmula Molecular:</strong><br/><br/>1. <strong>Massa da Fórmula Mínima (CH₂O):</strong><br/>   12 + 2(1) + 16 = 30 g/mol.<br/><br/>2. <strong>Fator Multiplicativo (n):</strong><br/>   n = Massa Molar Real / Massa Mínima<br/>   n = 180 / 30 = 6.<br/><br/>3. <strong>Fórmula Molecular:</strong><br/>   Multiplicamos os índices por 6: (CH₂O)₆ → <mark>C₆H₁₂O₆</mark> (Glicose)."
+                },
+                {
+                  "id": "q2-12-hard",
+                  "text": "[DESAFIO] Na análise de combustão de um hidrocarboneto (CxHy), todo o Carbono vira CO₂ e todo o Hidrogênio vira H₂O. Se a queima produziu muito CO₂ e pouca água, o que isso sugere sobre a proporção C:H no composto original?",
+                  "context": "CO2 vem do Carbono. H2O vem do Hidrogênio.",
+                  "hint": "DICA AVANÇADA: Se tem muito CO2, tinha muito Carbono. Se tem pouca água, tinha pouco Hidrogênio. A razão C/H é alta ou baixa?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "O composto tem alta porcentagem de Carbono em relação ao Hidrogênio.",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "O composto é muito rico em Hidrogênio."
+                    },
+                    {
+                      "id": "c",
+                      "text": "O composto contém oxigênio em sua estrutura."
+                    },
+                    {
+                      "id": "d",
+                      "text": "A reação foi incompleta."
+                    }
+                  ],
+                  "explanation": "<strong>Análise de Combustão:</strong><br/><br/>A quantidade de CO₂ formada é diretamente proporcional à quantidade de Carbono no combustível. A quantidade de H₂O é proporcional ao Hidrogênio. Se formou muito CO₂ e pouca água, significa que a proporção de Carbono para Hidrogênio na molécula original é <mark>alta</mark> (ex: benzeno C₆H₆ vs metano CH₄)."
+                }
+              ],
+              "type": "hard",
+              "unlockDelayHours": 15
+            }
+          ]
+        },
+        {
+          "id": "q-lvl3",
+          "title": "Nível 3: Soluções e Concentrações",
+          "description": "Molaridade, Diluição e Misturas",
+          "introMessage": "Você está prestes a iniciar o módulo Nível 3: Soluções e Concentrações. Respire fundo. A Fase 1 foca na construção da base. A Fase 2 exigirá tudo o que você aprendeu.",
+          "phases": [
+            {
+              "id": "q-lvl3-p1",
+              "title": "Fase 1: Conceitos Fundamentais",
+              "description": "Domine a base antes de avançar.",
+              "questions": [
+                {
+                  "id": "q3-1",
+                  "text": "Um técnico precisa preparar 500mL de uma solução aquosa de Hidróxido de Sódio (NaOH) com concentração de 0,2 mol/L. Sabendo que a massa molar do NaOH é 40 g/mol, qual a massa de soluto que ele deve pesar?",
+                  "context": "Você tem o volume (V) e a concentração (M). Precisa achar a massa (m). Lembre-se que a concentração diz quantos 'pacotes' (mols) existem em cada litro. Primeiro ache os pacotes, depois pese cada pacote.",
+                  "hint": "1. Converta o volume para Litros (sempre!). 500mL = ? L.<br/>2. Use a fórmula da Molaridade: M = n / V. Ache o 'n' (número de mols).<br/>3. Agora converta mols para gramas usando a Massa Molar (40g).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "2,0 g"
+                    },
+                    {
+                      "id": "b",
+                      "text": "4,0 g",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "8,0 g"
+                    },
+                    {
+                      "id": "d",
+                      "text": "40,0 g"
+                    }
+                  ],
+                  "explanation": "<strong>Roteiro de Cálculo:</strong><br/><br/>1. <strong>Volume:</strong> 500mL = 0,5 L.<br/>2. <strong>Mols necessários (n):</strong><br/>   M = n / V<br/>   0,2 = n / 0,5<br/>   n = 0,2 * 0,5 = <mark>0,1 mol</mark> de NaOH.<br/><br/>3. <strong>Massa (m):</strong><br/>   1 mol pesa 40g.<br/>   0,1 mol pesa X.<br/>   X = 0,1 * 40 = <mark>4,0 g</mark>."
+                },
+                {
+                  "id": "q3-2",
+                  "text": "O soro fisiológico é uma solução de Cloreto de Sódio (NaCl) a 0,9% (m/v). Isso significa que em cada 100mL de solução, existem 0,9g de sal. Se um paciente recebe 2 litros de soro na veia, quantos gramas de sal foram injetados?",
+                  "context": "Regra de três simples. Se em 100mL tem 0,9g, em 2000mL tem quanto?",
+                  "hint": "1. Converta 2 Litros para mL (2000 mL). <br/>2. Monte a regra de três: <br/>   100 mL --- 0,9 g <br/>   2000 mL --- X g",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "9 g"
+                    },
+                    {
+                      "id": "b",
+                      "text": "18 g",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "90 g"
+                    },
+                    {
+                      "id": "d",
+                      "text": "1,8 g"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Porcentagem (m/v):</strong><br/><br/>0,9% m/v significa 0,9g de soluto a cada 100mL de solução.<br/><br/>1. <strong>Volume Total:</strong> 2 L = 2000 mL.<br/>2. <strong>Regra de Três:</strong><br/>   100 mL ------ 0,9 g<br/>   2000 mL ----- X<br/>   X = (2000 * 0,9) / 100<br/>   X = 1800 / 100 = <mark>18 g de NaCl</mark>."
+                },
+                {
+                  "id": "q3-3",
+                  "text": "O teor alcoólico da gasolina brasileira é de 27% em volume (v/v) de etanol anidro. Ao abastecer um carro com 50 litros dessa gasolina, qual o volume de etanol puro que está sendo colocado no tanque?",
+                  "context": "De cada 100 litros, 27 são álcool. E de 50 litros?",
+                  "hint": "Calcule 27% de 50. <br/>0,27 vezes 50.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "13,5 Litros",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "27 Litros"
+                    },
+                    {
+                      "id": "c",
+                      "text": "10 Litros"
+                    },
+                    {
+                      "id": "d",
+                      "text": "1,35 Litros"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Porcentagem (v/v):</strong><br/><br/>Volume de Etanol = Volume Total × Porcentagem<br/>V = 50 L × 0,27<br/>V = <mark>13,5 Litros</mark> de etanol."
+                },
+                {
+                  "id": "q3-4",
+                  "text": "A concentração máxima permitida de chumbo na água potável é de 0,01 ppm (partes por milhão). Se uma análise detectar 0,05 mg de chumbo em 2 litros de água, essa água está potável? (Considere a densidade da água = 1 kg/L).",
+                  "context": "ppm significa 'partes por milhão'. Em soluções aquosas diluídas, 1 ppm é aproximadamente igual a 1 mg/L (miligrama por litro).",
+                  "hint": "1. Calcule a concentração da amostra em mg/L. Você tem 0,05 mg em 2 L. Quanto tem em 1 L? <br/>2. Compare esse valor com o limite de 0,01 mg/L.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Sim, a concentração é 0,0025 ppm."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Não, a concentração é 0,025 ppm, acima do limite.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Sim, a concentração é 0,01 ppm."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Não, a concentração é 0,05 ppm."
+                    }
+                  ],
+                  "explanation": "<strong>Análise de ppm:</strong><br/><br/>1. <strong>Cálculo da Concentração:</strong><br/>   C = massa (mg) / volume (L)<br/>   C = 0,05 mg / 2 L = <mark>0,025 mg/L</mark>.<br/><br/>2. <strong>Conversão para ppm:</strong><br/>   Em água, 1 mg/L ≈ 1 ppm.<br/>   Logo, temos 0,025 ppm.<br/><br/>3. <strong>Conclusão:</strong><br/>   0,025 ppm > 0,01 ppm (limite).<br/>   A água <mark>não está potável</mark>."
+                },
+                {
+                  "id": "q3-5",
+                  "text": "Qual a molaridade de uma solução preparada dissolvendo-se 117g de NaCl em água suficiente para completar 2 Litros de solução? (Massa Molar NaCl = 58,5 g/mol).",
+                  "context": "Molaridade é mols por litro. Primeiro ache os mols.",
+                  "hint": "1. Quantos mols são 117g? (Massa / Massa Molar). <br/>2. Divida esses mols pelo volume (2L).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "0,5 mol/L"
+                    },
+                    {
+                      "id": "b",
+                      "text": "1,0 mol/L",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "2,0 mol/L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "4,0 mol/L"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Molaridade:</strong><br/><br/>1. <strong>Número de Mols (n):</strong><br/>   n = massa / Massa Molar<br/>   n = 117g / 58,5 g/mol = <mark>2 mols</mark>.<br/><br/>2. <strong>Molaridade (M):</strong><br/>   M = n / V<br/>   M = 2 mols / 2 L = <mark>1,0 mol/L</mark>."
+                },
+                {
+                  "id": "q3-6",
+                  "text": "A molalidade (W) relaciona mols de soluto com a massa do SOLVENTE em kg. Se dissolvermos 0,5 mol de sacarose em 500g de água, qual será a molalidade da solução?",
+                  "context": "Cuidado: Molalidade usa kg de solvente, não Litros de solução.",
+                  "hint": "1. Converta a massa da água para kg. 500g = ? kg. <br/>2. Divida os mols (0,5) pelos kg de água.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "0,5 mol/kg"
+                    },
+                    {
+                      "id": "b",
+                      "text": "1,0 mol/kg",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "0,25 mol/kg"
+                    },
+                    {
+                      "id": "d",
+                      "text": "2,0 mol/kg"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Molalidade:</strong><br/><br/>1. <strong>Massa do Solvente:</strong> 500g = 0,5 kg.<br/>2. <strong>Molalidade (W):</strong><br/>   W = n soluto / m solvente (kg)<br/>   W = 0,5 mol / 0,5 kg = <mark>1,0 mol/kg</mark>."
+                },
+                {
+                  "id": "q3-7",
+                  "text": "Um laboratório possui um estoque de Ácido Clorídrico (HCl) 12 mol/L. Para um experimento, precisa-se de 100mL de solução 3 mol/L. Qual volume do ácido concentrado deve ser retirado do estoque para preparar essa solução diluída?",
+                  "context": "Fórmula da Diluição: C1 * V1 = C2 * V2. O que você tem antes = O que você tem depois.",
+                  "hint": "C1 = 12 (concentrado). V1 = ? (o que queremos achar). <br/>C2 = 3 (diluído). V2 = 100mL. <br/>Aplique a fórmula.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "10 mL"
+                    },
+                    {
+                      "id": "b",
+                      "text": "25 mL",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "50 mL"
+                    },
+                    {
+                      "id": "d",
+                      "text": "4 mL"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Diluição:</strong><br/><br/>C₁V₁ = C₂V₂<br/>12 * V₁ = 3 * 100<br/>12V₁ = 300<br/>V₁ = 300 / 12 = <mark>25 mL</mark>.<br/><br/>Deve-se pegar 25mL do ácido forte e adicionar água até completar 100mL."
+                },
+                {
+                  "id": "q3-8",
+                  "text": "Misturam-se 200mL de solução de NaOH 1,0 mol/L com 300mL de solução de NaOH 2,0 mol/L. Qual a concentração final da mistura?",
+                  "context": "Mistura de mesmo soluto. Calcule os mols totais e divida pelo volume total.",
+                  "hint": "1. Mols na primeira: 0,2 L * 1 = 0,2 mols. <br/>2. Mols na segunda: 0,3 L * 2 = 0,6 mols. <br/>3. Total de mols: 0,2 + 0,6 = 0,8. <br/>4. Volume total: 200 + 300 = 500mL (0,5 L). <br/>5. Concentração Final = Total Mols / Total Volume.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "1,5 mol/L"
+                    },
+                    {
+                      "id": "b",
+                      "text": "1,6 mol/L",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "3,0 mol/L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0,8 mol/L"
+                    }
+                  ],
+                  "explanation": "<strong>Mistura de Soluções (Mesmo Soluto):</strong><br/><br/>1. <strong>Solução A:</strong> n = 1,0 * 0,2 = 0,2 mols.<br/>2. <strong>Solução B:</strong> n = 2,0 * 0,3 = 0,6 mols.<br/>3. <strong>Total:</strong> n = 0,8 mols; V = 0,5 L.<br/>4. <strong>Concentração Final:</strong><br/>   M = 0,8 / 0,5 = <mark>1,6 mol/L</mark>."
+                },
+                {
+                  "id": "q3-9",
+                  "text": "Misturam-se 100mL de NaCl 1 mol/L com 100mL de KCl 1 mol/L. Qual a concentração final dos íons Cloreto (Cl⁻) na solução resultante?",
+                  "context": "O Cloreto vem dos dois sais. Calcule quanto Cl vem de cada um, some, e divida pelo novo volume total.",
+                  "hint": "1. Cl do NaCl: 0,1 L * 1 = 0,1 mol de Cl. <br/>2. Cl do KCl: 0,1 L * 1 = 0,1 mol de Cl. <br/>3. Total Cl: 0,2 mols. <br/>4. Volume Total: 100 + 100 = 200mL (0,2 L). <br/>5. Concentração = 0,2 mols / 0,2 L.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "0,5 mol/L"
+                    },
+                    {
+                      "id": "b",
+                      "text": "1,0 mol/L",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "2,0 mol/L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0,1 mol/L"
+                    }
+                  ],
+                  "explanation": "<strong>Mistura de Solutos Diferentes (Íon Comum):</strong><br/><br/>1. <strong>Mols de Cl⁻:</strong><br/>   - Do NaCl: 0,1 mol.<br/>   - Do KCl: 0,1 mol.<br/>   - Total: 0,2 mols.<br/><br/>2. <strong>Volume Final:</strong> 0,1 + 0,1 = 0,2 L.<br/><br/>3. <strong>Concentração Final [Cl⁻]:</strong><br/>   M = 0,2 mol / 0,2 L = <mark>1,0 mol/L</mark>."
+                },
+                {
+                  "id": "q3-10",
+                  "text": "Na titulação de 20mL de NaOH de concentração desconhecida, foram gastos 10mL de HCl 0,1 mol/L para atingir o ponto de equivalência. Qual a concentração da base?",
+                  "context": "Reação 1:1 (NaOH + HCl). No ponto de equivalência, mols de ácido = mols de base.",
+                  "hint": "1. Calcule os mols de ácido usados: 0,01 L * 0,1 = 0,001 mols. <br/>2. Como é 1:1, você tinha 0,001 mols de base. <br/>3. Esses 0,001 mols estavam em 20mL (0,02 L). Qual a concentração?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "0,05 mol/L",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "0,1 mol/L"
+                    },
+                    {
+                      "id": "c",
+                      "text": "0,2 mol/L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0,01 mol/L"
+                    }
+                  ],
+                  "explanation": "<strong>Titulação Ácido-Base:</strong><br/><br/>Reação: NaOH + HCl → NaCl + H₂O (1:1).<br/><br/>1. <strong>Mols de Ácido:</strong> n = 0,1 * 0,01 = 0,001 mol.<br/>2. <strong>Mols de Base:</strong> Igual ao ácido = 0,001 mol.<br/>3. <strong>Concentração da Base:</strong><br/>   M = n / V<br/>   M = 0,001 / 0,02 = <mark>0,05 mol/L</mark>."
+                },
+                {
+                  "id": "q3-11",
+                  "text": "A solubilidade do KNO₃ a 20°C é 32g/100g de água. Se prepararmos uma solução com 50g de KNO₃ em 100g de água a 20°C, como ela será classificada?",
+                  "context": "O limite é 32. Você colocou 50. O que acontece com o excesso?",
+                  "hint": "Se cabe 32 e você põe 50, 18 vão sobrar no fundo. Como chamamos uma solução que tem corpo de fundo?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Insaturada"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Saturada com corpo de fundo",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Supersaturada"
+                    },
+                    {
+                      "id": "d",
+                      "text": "Diluída"
+                    }
+                  ],
+                  "explanation": "<strong>Classificação de Soluções:</strong><br/><br/>O coeficiente de solubilidade é o limite máximo que a água dissolve. Como 50g > 32g, a água dissolverá apenas os 32g (ficando saturada) e os 18g restantes precipitarão, formando um sólido no fundo. Logo, é uma solução <mark>saturada com corpo de fundo</mark>."
+                },
+                {
+                  "id": "q3-12",
+                  "text": "Propriedades coligativas dependem apenas do número de partículas dissolvidas. Por que adicionar sal à água do macarrão faz com que ela ferva a uma temperatura superior a 100°C?",
+                  "context": "As partículas de sal 'seguram' as moléculas de água, dificultando que elas virem vapor.",
+                  "hint": "Chama-se Ebulioscopia. O soluto não volátil atrapalha a ebulição. Precisa de mais energia (temperatura maior) para vencer essa atração.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Porque o sal reage com a água liberando calor (exotérmica)."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Porque as partículas de soluto diminuem a pressão de vapor da água, exigindo maior temperatura para ferver (Ebulioscopia).",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Porque o sal aumenta a densidade da água."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Porque o sal diminui a tensão superficial."
+                    }
+                  ],
+                  "explanation": "<strong>Efeito Ebulioscópico:</strong><br/><br/>A adição de um soluto não volátil (sal) diminui a pressão de vapor do solvente. Isso significa que as moléculas de água têm mais dificuldade para escapar para a fase gasosa. Consequentemente, é necessário aquecer a água a uma temperatura <mark>maior que 100°C</mark> para que sua pressão de vapor se iguale à pressão atmosférica e entre em ebulição."
+                }
+              ],
+              "type": "standard"
+            },
+            {
+              "id": "q-lvl3-p2",
+              "title": "Fase 2: Aprofundamento Crítico",
+              "description": "Questões complexas com cronômetro de desbloqueio.",
+              "questions": [
+                {
+                  "id": "q3-1-hard",
+                  "text": "[DESAFIO] Um técnico precisa preparar 500mL de uma solução aquosa de Hidróxido de Sódio (NaOH) com concentração de 0,2 mol/L. Sabendo que a massa molar do NaOH é 40 g/mol, qual a massa de soluto que ele deve pesar?",
+                  "context": "Você tem o volume (V) e a concentração (M). Precisa achar a massa (m). Lembre-se que a concentração diz quantos 'pacotes' (mols) existem em cada litro. Primeiro ache os pacotes, depois pese cada pacote.",
+                  "hint": "DICA AVANÇADA: 1. Converta o volume para Litros (sempre!). 500mL = ? L.<br/>2. Use a fórmula da Molaridade: M = n / V. Ache o 'n' (número de mols).<br/>3. Agora converta mols para gramas usando a Massa Molar (40g).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "2,0 g"
+                    },
+                    {
+                      "id": "b",
+                      "text": "4,0 g",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "8,0 g"
+                    },
+                    {
+                      "id": "d",
+                      "text": "40,0 g"
+                    }
+                  ],
+                  "explanation": "<strong>Roteiro de Cálculo:</strong><br/><br/>1. <strong>Volume:</strong> 500mL = 0,5 L.<br/>2. <strong>Mols necessários (n):</strong><br/>   M = n / V<br/>   0,2 = n / 0,5<br/>   n = 0,2 * 0,5 = <mark>0,1 mol</mark> de NaOH.<br/><br/>3. <strong>Massa (m):</strong><br/>   1 mol pesa 40g.<br/>   0,1 mol pesa X.<br/>   X = 0,1 * 40 = <mark>4,0 g</mark>."
+                },
+                {
+                  "id": "q3-2-hard",
+                  "text": "[DESAFIO] O soro fisiológico é uma solução de Cloreto de Sódio (NaCl) a 0,9% (m/v). Isso significa que em cada 100mL de solução, existem 0,9g de sal. Se um paciente recebe 2 litros de soro na veia, quantos gramas de sal foram injetados?",
+                  "context": "Regra de três simples. Se em 100mL tem 0,9g, em 2000mL tem quanto?",
+                  "hint": "DICA AVANÇADA: 1. Converta 2 Litros para mL (2000 mL). <br/>2. Monte a regra de três: <br/>   100 mL --- 0,9 g <br/>   2000 mL --- X g",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "9 g"
+                    },
+                    {
+                      "id": "b",
+                      "text": "18 g",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "90 g"
+                    },
+                    {
+                      "id": "d",
+                      "text": "1,8 g"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Porcentagem (m/v):</strong><br/><br/>0,9% m/v significa 0,9g de soluto a cada 100mL de solução.<br/><br/>1. <strong>Volume Total:</strong> 2 L = 2000 mL.<br/>2. <strong>Regra de Três:</strong><br/>   100 mL ------ 0,9 g<br/>   2000 mL ----- X<br/>   X = (2000 * 0,9) / 100<br/>   X = 1800 / 100 = <mark>18 g de NaCl</mark>."
+                },
+                {
+                  "id": "q3-3-hard",
+                  "text": "[DESAFIO] O teor alcoólico da gasolina brasileira é de 27% em volume (v/v) de etanol anidro. Ao abastecer um carro com 50 litros dessa gasolina, qual o volume de etanol puro que está sendo colocado no tanque?",
+                  "context": "De cada 100 litros, 27 são álcool. E de 50 litros?",
+                  "hint": "DICA AVANÇADA: Calcule 27% de 50. <br/>0,27 vezes 50.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "13,5 Litros",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "27 Litros"
+                    },
+                    {
+                      "id": "c",
+                      "text": "10 Litros"
+                    },
+                    {
+                      "id": "d",
+                      "text": "1,35 Litros"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Porcentagem (v/v):</strong><br/><br/>Volume de Etanol = Volume Total × Porcentagem<br/>V = 50 L × 0,27<br/>V = <mark>13,5 Litros</mark> de etanol."
+                },
+                {
+                  "id": "q3-4-hard",
+                  "text": "[DESAFIO] A concentração máxima permitida de chumbo na água potável é de 0,01 ppm (partes por milhão). Se uma análise detectar 0,05 mg de chumbo em 2 litros de água, essa água está potável? (Considere a densidade da água = 1 kg/L).",
+                  "context": "ppm significa 'partes por milhão'. Em soluções aquosas diluídas, 1 ppm é aproximadamente igual a 1 mg/L (miligrama por litro).",
+                  "hint": "DICA AVANÇADA: 1. Calcule a concentração da amostra em mg/L. Você tem 0,05 mg em 2 L. Quanto tem em 1 L? <br/>2. Compare esse valor com o limite de 0,01 mg/L.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Sim, a concentração é 0,0025 ppm."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Não, a concentração é 0,025 ppm, acima do limite.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Sim, a concentração é 0,01 ppm."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Não, a concentração é 0,05 ppm."
+                    }
+                  ],
+                  "explanation": "<strong>Análise de ppm:</strong><br/><br/>1. <strong>Cálculo da Concentração:</strong><br/>   C = massa (mg) / volume (L)<br/>   C = 0,05 mg / 2 L = <mark>0,025 mg/L</mark>.<br/><br/>2. <strong>Conversão para ppm:</strong><br/>   Em água, 1 mg/L ≈ 1 ppm.<br/>   Logo, temos 0,025 ppm.<br/><br/>3. <strong>Conclusão:</strong><br/>   0,025 ppm > 0,01 ppm (limite).<br/>   A água <mark>não está potável</mark>."
+                },
+                {
+                  "id": "q3-5-hard",
+                  "text": "[DESAFIO] Qual a molaridade de uma solução preparada dissolvendo-se 117g de NaCl em água suficiente para completar 2 Litros de solução? (Massa Molar NaCl = 58,5 g/mol).",
+                  "context": "Molaridade é mols por litro. Primeiro ache os mols.",
+                  "hint": "DICA AVANÇADA: 1. Quantos mols são 117g? (Massa / Massa Molar). <br/>2. Divida esses mols pelo volume (2L).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "0,5 mol/L"
+                    },
+                    {
+                      "id": "b",
+                      "text": "1,0 mol/L",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "2,0 mol/L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "4,0 mol/L"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Molaridade:</strong><br/><br/>1. <strong>Número de Mols (n):</strong><br/>   n = massa / Massa Molar<br/>   n = 117g / 58,5 g/mol = <mark>2 mols</mark>.<br/><br/>2. <strong>Molaridade (M):</strong><br/>   M = n / V<br/>   M = 2 mols / 2 L = <mark>1,0 mol/L</mark>."
+                },
+                {
+                  "id": "q3-6-hard",
+                  "text": "[DESAFIO] A molalidade (W) relaciona mols de soluto com a massa do SOLVENTE em kg. Se dissolvermos 0,5 mol de sacarose em 500g de água, qual será a molalidade da solução?",
+                  "context": "Cuidado: Molalidade usa kg de solvente, não Litros de solução.",
+                  "hint": "DICA AVANÇADA: 1. Converta a massa da água para kg. 500g = ? kg. <br/>2. Divida os mols (0,5) pelos kg de água.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "0,5 mol/kg"
+                    },
+                    {
+                      "id": "b",
+                      "text": "1,0 mol/kg",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "0,25 mol/kg"
+                    },
+                    {
+                      "id": "d",
+                      "text": "2,0 mol/kg"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Molalidade:</strong><br/><br/>1. <strong>Massa do Solvente:</strong> 500g = 0,5 kg.<br/>2. <strong>Molalidade (W):</strong><br/>   W = n soluto / m solvente (kg)<br/>   W = 0,5 mol / 0,5 kg = <mark>1,0 mol/kg</mark>."
+                },
+                {
+                  "id": "q3-7-hard",
+                  "text": "[DESAFIO] Um laboratório possui um estoque de Ácido Clorídrico (HCl) 12 mol/L. Para um experimento, precisa-se de 100mL de solução 3 mol/L. Qual volume do ácido concentrado deve ser retirado do estoque para preparar essa solução diluída?",
+                  "context": "Fórmula da Diluição: C1 * V1 = C2 * V2. O que você tem antes = O que você tem depois.",
+                  "hint": "DICA AVANÇADA: C1 = 12 (concentrado). V1 = ? (o que queremos achar). <br/>C2 = 3 (diluído). V2 = 100mL. <br/>Aplique a fórmula.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "10 mL"
+                    },
+                    {
+                      "id": "b",
+                      "text": "25 mL",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "50 mL"
+                    },
+                    {
+                      "id": "d",
+                      "text": "4 mL"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de Diluição:</strong><br/><br/>C₁V₁ = C₂V₂<br/>12 * V₁ = 3 * 100<br/>12V₁ = 300<br/>V₁ = 300 / 12 = <mark>25 mL</mark>.<br/><br/>Deve-se pegar 25mL do ácido forte e adicionar água até completar 100mL."
+                },
+                {
+                  "id": "q3-8-hard",
+                  "text": "[DESAFIO] Misturam-se 200mL de solução de NaOH 1,0 mol/L com 300mL de solução de NaOH 2,0 mol/L. Qual a concentração final da mistura?",
+                  "context": "Mistura de mesmo soluto. Calcule os mols totais e divida pelo volume total.",
+                  "hint": "DICA AVANÇADA: 1. Mols na primeira: 0,2 L * 1 = 0,2 mols. <br/>2. Mols na segunda: 0,3 L * 2 = 0,6 mols. <br/>3. Total de mols: 0,2 + 0,6 = 0,8. <br/>4. Volume total: 200 + 300 = 500mL (0,5 L). <br/>5. Concentração Final = Total Mols / Total Volume.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "1,5 mol/L"
+                    },
+                    {
+                      "id": "b",
+                      "text": "1,6 mol/L",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "3,0 mol/L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0,8 mol/L"
+                    }
+                  ],
+                  "explanation": "<strong>Mistura de Soluções (Mesmo Soluto):</strong><br/><br/>1. <strong>Solução A:</strong> n = 1,0 * 0,2 = 0,2 mols.<br/>2. <strong>Solução B:</strong> n = 2,0 * 0,3 = 0,6 mols.<br/>3. <strong>Total:</strong> n = 0,8 mols; V = 0,5 L.<br/>4. <strong>Concentração Final:</strong><br/>   M = 0,8 / 0,5 = <mark>1,6 mol/L</mark>."
+                },
+                {
+                  "id": "q3-9-hard",
+                  "text": "[DESAFIO] Misturam-se 100mL de NaCl 1 mol/L com 100mL de KCl 1 mol/L. Qual a concentração final dos íons Cloreto (Cl⁻) na solução resultante?",
+                  "context": "O Cloreto vem dos dois sais. Calcule quanto Cl vem de cada um, some, e divida pelo novo volume total.",
+                  "hint": "DICA AVANÇADA: 1. Cl do NaCl: 0,1 L * 1 = 0,1 mol de Cl. <br/>2. Cl do KCl: 0,1 L * 1 = 0,1 mol de Cl. <br/>3. Total Cl: 0,2 mols. <br/>4. Volume Total: 100 + 100 = 200mL (0,2 L). <br/>5. Concentração = 0,2 mols / 0,2 L.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "0,5 mol/L"
+                    },
+                    {
+                      "id": "b",
+                      "text": "1,0 mol/L",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "2,0 mol/L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0,1 mol/L"
+                    }
+                  ],
+                  "explanation": "<strong>Mistura de Solutos Diferentes (Íon Comum):</strong><br/><br/>1. <strong>Mols de Cl⁻:</strong><br/>   - Do NaCl: 0,1 mol.<br/>   - Do KCl: 0,1 mol.<br/>   - Total: 0,2 mols.<br/><br/>2. <strong>Volume Final:</strong> 0,1 + 0,1 = 0,2 L.<br/><br/>3. <strong>Concentração Final [Cl⁻]:</strong><br/>   M = 0,2 mol / 0,2 L = <mark>1,0 mol/L</mark>."
+                },
+                {
+                  "id": "q3-10-hard",
+                  "text": "[DESAFIO] Na titulação de 20mL de NaOH de concentração desconhecida, foram gastos 10mL de HCl 0,1 mol/L para atingir o ponto de equivalência. Qual a concentração da base?",
+                  "context": "Reação 1:1 (NaOH + HCl). No ponto de equivalência, mols de ácido = mols de base.",
+                  "hint": "DICA AVANÇADA: 1. Calcule os mols de ácido usados: 0,01 L * 0,1 = 0,001 mols. <br/>2. Como é 1:1, você tinha 0,001 mols de base. <br/>3. Esses 0,001 mols estavam em 20mL (0,02 L). Qual a concentração?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "0,05 mol/L",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "0,1 mol/L"
+                    },
+                    {
+                      "id": "c",
+                      "text": "0,2 mol/L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0,01 mol/L"
+                    }
+                  ],
+                  "explanation": "<strong>Titulação Ácido-Base:</strong><br/><br/>Reação: NaOH + HCl → NaCl + H₂O (1:1).<br/><br/>1. <strong>Mols de Ácido:</strong> n = 0,1 * 0,01 = 0,001 mol.<br/>2. <strong>Mols de Base:</strong> Igual ao ácido = 0,001 mol.<br/>3. <strong>Concentração da Base:</strong><br/>   M = n / V<br/>   M = 0,001 / 0,02 = <mark>0,05 mol/L</mark>."
+                },
+                {
+                  "id": "q3-11-hard",
+                  "text": "[DESAFIO] A solubilidade do KNO₃ a 20°C é 32g/100g de água. Se prepararmos uma solução com 50g de KNO₃ em 100g de água a 20°C, como ela será classificada?",
+                  "context": "O limite é 32. Você colocou 50. O que acontece com o excesso?",
+                  "hint": "DICA AVANÇADA: Se cabe 32 e você põe 50, 18 vão sobrar no fundo. Como chamamos uma solução que tem corpo de fundo?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Insaturada"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Saturada com corpo de fundo",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Supersaturada"
+                    },
+                    {
+                      "id": "d",
+                      "text": "Diluída"
+                    }
+                  ],
+                  "explanation": "<strong>Classificação de Soluções:</strong><br/><br/>O coeficiente de solubilidade é o limite máximo que a água dissolve. Como 50g > 32g, a água dissolverá apenas os 32g (ficando saturada) e os 18g restantes precipitarão, formando um sólido no fundo. Logo, é uma solução <mark>saturada com corpo de fundo</mark>."
+                },
+                {
+                  "id": "q3-12-hard",
+                  "text": "[DESAFIO] Propriedades coligativas dependem apenas do número de partículas dissolvidas. Por que adicionar sal à água do macarrão faz com que ela ferva a uma temperatura superior a 100°C?",
+                  "context": "As partículas de sal 'seguram' as moléculas de água, dificultando que elas virem vapor.",
+                  "hint": "DICA AVANÇADA: Chama-se Ebulioscopia. O soluto não volátil atrapalha a ebulição. Precisa de mais energia (temperatura maior) para vencer essa atração.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Porque o sal reage com a água liberando calor (exotérmica)."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Porque as partículas de soluto diminuem a pressão de vapor da água, exigindo maior temperatura para ferver (Ebulioscopia).",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Porque o sal aumenta a densidade da água."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Porque o sal diminui a tensão superficial."
+                    }
+                  ],
+                  "explanation": "<strong>Efeito Ebulioscópico:</strong><br/><br/>A adição de um soluto não volátil (sal) diminui a pressão de vapor do solvente. Isso significa que as moléculas de água têm mais dificuldade para escapar para a fase gasosa. Consequentemente, é necessário aquecer a água a uma temperatura <mark>maior que 100°C</mark> para que sua pressão de vapor se iguale à pressão atmosférica e entre em ebulição."
+                }
+              ],
+              "type": "hard",
+              "unlockDelayHours": 15
+            }
+          ]
+        },
+        {
+          "id": "q-lvl4",
+          "title": "Nível 4: Termoquímica e Cinética",
+          "description": "Entalpia, Energia de Ativação e Velocidade",
+          "introMessage": "Você está prestes a iniciar o módulo Nível 4: Termoquímica e Cinética. Respire fundo. A Fase 1 foca na construção da base. A Fase 2 exigirá tudo o que você aprendeu.",
+          "phases": [
+            {
+              "id": "q-lvl4-p1",
+              "title": "Fase 1: Conceitos Fundamentais",
+              "description": "Domine a base antes de avançar.",
+              "questions": [
+                {
+                  "id": "q4-1",
+                  "text": "Uma reação química libera 500 kJ de energia para o meio ambiente. Qual é o sinal da variação de entalpia (ΔH) e como essa reação é classificada?",
+                  "context": "Se a energia sai do sistema para fora, o sistema perdeu energia. Pense no saldo bancário: se o dinheiro sai, o saldo fica negativo.",
+                  "hint": "Libera calor = Exotérmica. <br/>Absorve calor = Endotérmica. <br/>Perda de energia = Sinal negativo.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "ΔH > 0, Endotérmica"
+                    },
+                    {
+                      "id": "b",
+                      "text": "ΔH < 0, Exotérmica",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "ΔH > 0, Exotérmica"
+                    },
+                    {
+                      "id": "d",
+                      "text": "ΔH < 0, Endotérmica"
+                    }
+                  ],
+                  "explanation": "<strong>Termoquímica Básica:</strong><br/><br/>Quando uma reação <strong>libera</strong> calor, o sistema perde energia. Logo, a entalpia final é menor que a inicial, resultando em um ΔH negativo (ΔH < 0). Esse tipo de processo é chamado de <mark>Exotérmico</mark>."
+                },
+                {
+                  "id": "q4-2",
+                  "text": "Observe o gráfico de energia de uma reação: Os reagentes estão no patamar de 200 kJ e os produtos no patamar de 500 kJ. Qual o valor de ΔH e o tipo de reação?",
+                  "context": "Final - Inicial. Produtos - Reagentes.",
+                  "hint": "500 - 200 = ? <br/>O valor subiu ou desceu? Se subiu, absorveu energia.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "+300 kJ, Exotérmica"
+                    },
+                    {
+                      "id": "b",
+                      "text": "-300 kJ, Exotérmica"
+                    },
+                    {
+                      "id": "c",
+                      "text": "+300 kJ, Endotérmica",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "-300 kJ, Endotérmica"
+                    }
+                  ],
+                  "explanation": "<strong>Interpretação Gráfica:</strong><br/><br/>ΔH = H(produtos) - H(reagentes)<br/>ΔH = 500 - 200 = <mark>+300 kJ</mark>.<br/><br/>Como o ΔH é positivo, o sistema ganhou energia, logo é uma reação <mark>Endotérmica</mark>."
+                },
+                {
+                  "id": "q4-3",
+                  "text": "Dadas as equações termoquímicas:<br/>1) C + O₂ → CO₂ (ΔH = -393 kJ)<br/>2) CO + ½O₂ → CO₂ (ΔH = -283 kJ)<br/>Calcule o ΔH da reação de formação do monóxido de carbono: C + ½O₂ → CO.",
+                  "context": "Lei de Hess. Você quer chegar em C + ½O₂ → CO. <br/>A equação 1 tem C no reagente (ok). <br/>A equação 2 tem CO no reagente, mas você quer no produto. Inverta a equação 2 (e o sinal do ΔH).",
+                  "hint": "Mantenha a eq. 1: -393. <br/>Inverta a eq. 2: +283. <br/>Some os valores.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "-676 kJ"
+                    },
+                    {
+                      "id": "b",
+                      "text": "-110 kJ",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "+110 kJ"
+                    },
+                    {
+                      "id": "d",
+                      "text": "+676 kJ"
+                    }
+                  ],
+                  "explanation": "<strong>Lei de Hess:</strong><br/><br/>Objetivo: C + ½O₂ → CO<br/><br/>1. Manter eq. 1: C + O₂ → CO₂ (ΔH = -393)<br/>2. Inverter eq. 2: CO₂ → CO + ½O₂ (ΔH = +283)<br/><br/>Somando:<br/>C + O₂ + CO₂ → CO₂ + CO + ½O₂<br/>Cancelando CO₂ e simplificando O₂:<br/>C + ½O₂ → CO<br/><br/>ΔH Total = -393 + 283 = <mark>-110 kJ</mark>."
+                },
+                {
+                  "id": "q4-4",
+                  "text": "Calcule o ΔH da reação H₂ + Cl₂ → 2HCl, dadas as energias de ligação (kJ/mol):<br/>H-H: 436<br/>Cl-Cl: 242<br/>H-Cl: 431",
+                  "context": "Quebrar ligações absorve energia (+) (Reagentes). Formar ligações libera energia (-) (Produtos).",
+                  "hint": "1. Quebra H-H (+436) e Cl-Cl (+242). Total absorvido? <br/>2. Forma 2 ligações H-Cl (2 * -431). Total liberado? <br/>3. Some tudo.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "-184 kJ",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "+184 kJ"
+                    },
+                    {
+                      "id": "c",
+                      "text": "-247 kJ"
+                    },
+                    {
+                      "id": "d",
+                      "text": "+247 kJ"
+                    }
+                  ],
+                  "explanation": "<strong>Energia de Ligação:</strong><br/><br/>1. <strong>Quebra (Reagentes - Endotérmico):</strong><br/>   H-H: +436<br/>   Cl-Cl: +242<br/>   Total Absorvido: +678 kJ<br/><br/>2. <strong>Formação (Produtos - Exotérmico):</strong><br/>   2 x H-Cl: 2 * (-431) = -862 kJ<br/><br/>3. <strong>Saldo Final:</strong><br/>   ΔH = +678 - 862 = <mark>-184 kJ</mark>."
+                },
+                {
+                  "id": "q4-5",
+                  "text": "A entropia (S) mede o grau de desordem de um sistema. Qual das seguintes mudanças representa um aumento de entropia (ΔS > 0)?",
+                  "context": "Onde há mais bagunça? Sólido (organizado), Líquido (médio), Gás (caos).",
+                  "hint": "Procure a alternativa onde o estado físico muda para um mais desordenado (Sólido -> Líquido -> Gás) ou onde o número de moléculas de gás aumenta.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Congelamento da água (Líquido -> Sólido)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Condensação do vapor (Gás -> Líquido)"
+                    },
+                    {
+                      "id": "c",
+                      "text": "Sublimação do gelo seco (Sólido -> Gás)",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "Compressão de um gás (Volume menor)"
+                    }
+                  ],
+                  "explanation": "<strong>Entropia:</strong><br/><br/>A entropia aumenta com a desordem e a liberdade de movimento das partículas. A transição de Sólido (partículas presas) para Gás (partículas livres e caóticas) representa o maior <mark>aumento de entropia</mark> possível entre as opções."
+                },
+                {
+                  "id": "q4-6",
+                  "text": "Para que uma reação seja espontânea em qualquer temperatura, quais devem ser os sinais de ΔH (entalpia) e ΔS (entropia)? Fórmula: ΔG = ΔH - TΔS.",
+                  "context": "Para ser espontânea, ΔG deve ser negativo. Se T é sempre positiva (Kelvin), como garantir que o resultado seja sempre negativo?",
+                  "hint": "Você quer ΔH negativo (libera energia) e ΔS positivo (aumenta bagunça). Assim, - (algo positivo) fica mais negativo ainda.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "ΔH > 0 e ΔS < 0"
+                    },
+                    {
+                      "id": "b",
+                      "text": "ΔH < 0 e ΔS > 0",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "ΔH < 0 e ΔS < 0"
+                    },
+                    {
+                      "id": "d",
+                      "text": "ΔH > 0 e ΔS > 0"
+                    }
+                  ],
+                  "explanation": "<strong>Energia Livre de Gibbs:</strong><br/><br/>ΔG = ΔH - TΔS<br/>Para ΔG ser sempre negativo (espontâneo):<br/>1. ΔH deve ser negativo (favorece, exotérmico).<br/>2. -TΔS deve ser negativo, logo ΔS deve ser positivo (aumento de desordem).<br/><br/>Com <mark>ΔH < 0 e ΔS > 0</mark>, ambos os termos contribuem para diminuir a energia livre."
+                },
+                {
+                  "id": "q4-7",
+                  "text": "Na reação A → B, a concentração de A cai de 10 mol/L para 2 mol/L em 4 minutos. Qual a velocidade média da reação em relação a A?",
+                  "context": "Velocidade = Variação da concentração / Tempo.",
+                  "hint": "Quanto mudou? 10 - 2 = 8. <br/>Em quanto tempo? 4 min. <br/>Divida um pelo outro.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "1 mol/L.min"
+                    },
+                    {
+                      "id": "b",
+                      "text": "2 mol/L.min",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "4 mol/L.min"
+                    },
+                    {
+                      "id": "d",
+                      "text": "8 mol/L.min"
+                    }
+                  ],
+                  "explanation": "<strong>Velocidade Média:</strong><br/><br/>Vm = |ΔC| / Δt<br/>Vm = |2 - 10| / 4<br/>Vm = 8 / 4 = <mark>2 mol/L.min</mark>."
+                },
+                {
+                  "id": "q4-8",
+                  "text": "Segundo a Teoria das Colisões, qual dos fatores abaixo NÃO aumenta a velocidade de uma reação?",
+                  "context": "Para reagir, tem que bater. Bater com força e do jeito certo. O que ajuda isso?",
+                  "hint": "Temperatura aumenta agitação (ajuda). Superfície de contato aumenta área de batida (ajuda). Catalisador facilita o caminho (ajuda). E o volume do recipiente em gases?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Aumento da Temperatura"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Aumento da Superfície de Contato"
+                    },
+                    {
+                      "id": "c",
+                      "text": "Adição de um Catalisador"
+                    },
+                    {
+                      "id": "d",
+                      "text": "Aumento do Volume do recipiente (para gases)",
+                      "correct": true
+                    }
+                  ],
+                  "explanation": "<strong>Fatores Cinéticos:</strong><br/><br/>Aumentar o volume do recipiente (para gases) diminui a pressão e afasta as moléculas umas das outras. Isso <strong>diminui</strong> a frequência de colisões e, consequentemente, <mark>diminui a velocidade</mark> da reação. Os outros fatores listados aumentam a velocidade."
+                },
+                {
+                  "id": "q4-9",
+                  "text": "A Energia de Ativação (Ea) é a barreira energética que os reagentes devem vencer para virar produtos. Quanto maior a Ea:",
+                  "context": "Imagine um muro alto que você tem que pular. Quanto mais alto o muro...",
+                  "hint": "Mais difícil pular = Mais lenta a reação.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Mais rápida é a reação."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Mais lenta é a reação.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Mais exotérmica é a reação."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Menor é a variação de entalpia."
+                    }
+                  ],
+                  "explanation": "<strong>Energia de Ativação:</strong><br/><br/>A Ea funciona como um obstáculo. Quanto maior a barreira (Ea), menos moléculas têm energia suficiente para ultrapassá-la por segundo. Portanto, <mark>mais lenta</mark> será a reação."
+                },
+                {
+                  "id": "q4-10",
+                  "text": "Qual a função principal de um catalisador em uma reação química?",
+                  "context": "O catalisador é um atalho. Ele não muda onde você começa nem onde termina, só o caminho.",
+                  "hint": "Ele muda o ΔH? Não. Ele é consumido? Não. Ele abaixa o muro (Ea).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Aumentar o rendimento (quantidade de produto)."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Diminuir a Energia de Ativação, aumentando a velocidade.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Tornar a reação mais exotérmica."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Deslocar o equilíbrio para os produtos."
+                    }
+                  ],
+                  "explanation": "<strong>Catalisadores:</strong><br/><br/>Catalisadores criam um caminho alternativo para a reação (mecanismo) que exige menos energia. Ao <mark>diminuir a Energia de Ativação</mark>, eles aumentam a velocidade da reação sem serem consumidos no processo e sem alterar o ΔH."
+                },
+                {
+                  "id": "q4-11",
+                  "text": "Para a reação elementar 2A + B → C, qual a expressão da Lei da Velocidade?",
+                  "context": "Em reações elementares, os expoentes na lei da velocidade são os próprios coeficientes estequiométricos.",
+                  "hint": "V = k [A]^? [B]^? <br/>Olhe os números na frente de A e B.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "V = k [A][B]"
+                    },
+                    {
+                      "id": "b",
+                      "text": "V = k [A]²[B]",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "V = k [A][B]²"
+                    },
+                    {
+                      "id": "d",
+                      "text": "V = k [A]²"
+                    }
+                  ],
+                  "explanation": "<strong>Lei da Velocidade (Reação Elementar):</strong><br/><br/>Para reações que ocorrem em uma única etapa (elementares), a ordem de cada reagente é igual ao seu coeficiente na equação balanceada.<br/>Como temos 2A e 1B, a lei é <mark>V = k [A]² [B]¹</mark>."
+                },
+                {
+                  "id": "q4-12",
+                  "text": "No equilíbrio químico N₂ + 3H₂ ⇌ 2NH₃, a expressão da constante de equilíbrio (Kc) é:",
+                  "context": "Kc = [Produtos] / [Reagentes]. Elevados aos seus coeficientes.",
+                  "hint": "Produto: NH₃ (coeficiente 2). <br/>Reagentes: N₂ (coef 1) e H₂ (coef 3).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Kc = [NH₃] / ([N₂][H₂])"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Kc = [N₂][H₂]³ / [NH₃]²"
+                    },
+                    {
+                      "id": "c",
+                      "text": "Kc = [NH₃]² / ([N₂][H₂]³)",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "Kc = [NH₃]² / ([N₂] + [H₂]³)"
+                    }
+                  ],
+                  "explanation": "<strong>Constante de Equilíbrio (Kc):</strong><br/><br/>A expressão é sempre a razão entre as concentrações dos produtos e reagentes, cada um elevado ao seu coeficiente estequiométrico.<br/>Produto: NH₃ (elevado a 2).<br/>Reagentes: N₂ (elevado a 1) e H₂ (elevado a 3).<br/>Logo, <mark>Kc = [NH₃]² / ([N₂][H₂]³)</mark>."
+                }
+              ],
+              "type": "standard"
+            },
+            {
+              "id": "q-lvl4-p2",
+              "title": "Fase 2: Aprofundamento Crítico",
+              "description": "Questões complexas com cronômetro de desbloqueio.",
+              "questions": [
+                {
+                  "id": "q4-1-hard",
+                  "text": "[DESAFIO] Uma reação química libera 500 kJ de energia para o meio ambiente. Qual é o sinal da variação de entalpia (ΔH) e como essa reação é classificada?",
+                  "context": "Se a energia sai do sistema para fora, o sistema perdeu energia. Pense no saldo bancário: se o dinheiro sai, o saldo fica negativo.",
+                  "hint": "DICA AVANÇADA: Libera calor = Exotérmica. <br/>Absorve calor = Endotérmica. <br/>Perda de energia = Sinal negativo.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "ΔH > 0, Endotérmica"
+                    },
+                    {
+                      "id": "b",
+                      "text": "ΔH < 0, Exotérmica",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "ΔH > 0, Exotérmica"
+                    },
+                    {
+                      "id": "d",
+                      "text": "ΔH < 0, Endotérmica"
+                    }
+                  ],
+                  "explanation": "<strong>Termoquímica Básica:</strong><br/><br/>Quando uma reação <strong>libera</strong> calor, o sistema perde energia. Logo, a entalpia final é menor que a inicial, resultando em um ΔH negativo (ΔH < 0). Esse tipo de processo é chamado de <mark>Exotérmico</mark>."
+                },
+                {
+                  "id": "q4-2-hard",
+                  "text": "[DESAFIO] Observe o gráfico de energia de uma reação: Os reagentes estão no patamar de 200 kJ e os produtos no patamar de 500 kJ. Qual o valor de ΔH e o tipo de reação?",
+                  "context": "Final - Inicial. Produtos - Reagentes.",
+                  "hint": "DICA AVANÇADA: 500 - 200 = ? <br/>O valor subiu ou desceu? Se subiu, absorveu energia.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "+300 kJ, Exotérmica"
+                    },
+                    {
+                      "id": "b",
+                      "text": "-300 kJ, Exotérmica"
+                    },
+                    {
+                      "id": "c",
+                      "text": "+300 kJ, Endotérmica",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "-300 kJ, Endotérmica"
+                    }
+                  ],
+                  "explanation": "<strong>Interpretação Gráfica:</strong><br/><br/>ΔH = H(produtos) - H(reagentes)<br/>ΔH = 500 - 200 = <mark>+300 kJ</mark>.<br/><br/>Como o ΔH é positivo, o sistema ganhou energia, logo é uma reação <mark>Endotérmica</mark>."
+                },
+                {
+                  "id": "q4-3-hard",
+                  "text": "[DESAFIO] Dadas as equações termoquímicas:<br/>1) C + O₂ → CO₂ (ΔH = -393 kJ)<br/>2) CO + ½O₂ → CO₂ (ΔH = -283 kJ)<br/>Calcule o ΔH da reação de formação do monóxido de carbono: C + ½O₂ → CO.",
+                  "context": "Lei de Hess. Você quer chegar em C + ½O₂ → CO. <br/>A equação 1 tem C no reagente (ok). <br/>A equação 2 tem CO no reagente, mas você quer no produto. Inverta a equação 2 (e o sinal do ΔH).",
+                  "hint": "DICA AVANÇADA: Mantenha a eq. 1: -393. <br/>Inverta a eq. 2: +283. <br/>Some os valores.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "-676 kJ"
+                    },
+                    {
+                      "id": "b",
+                      "text": "-110 kJ",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "+110 kJ"
+                    },
+                    {
+                      "id": "d",
+                      "text": "+676 kJ"
+                    }
+                  ],
+                  "explanation": "<strong>Lei de Hess:</strong><br/><br/>Objetivo: C + ½O₂ → CO<br/><br/>1. Manter eq. 1: C + O₂ → CO₂ (ΔH = -393)<br/>2. Inverter eq. 2: CO₂ → CO + ½O₂ (ΔH = +283)<br/><br/>Somando:<br/>C + O₂ + CO₂ → CO₂ + CO + ½O₂<br/>Cancelando CO₂ e simplificando O₂:<br/>C + ½O₂ → CO<br/><br/>ΔH Total = -393 + 283 = <mark>-110 kJ</mark>."
+                },
+                {
+                  "id": "q4-4-hard",
+                  "text": "[DESAFIO] Calcule o ΔH da reação H₂ + Cl₂ → 2HCl, dadas as energias de ligação (kJ/mol):<br/>H-H: 436<br/>Cl-Cl: 242<br/>H-Cl: 431",
+                  "context": "Quebrar ligações absorve energia (+) (Reagentes). Formar ligações libera energia (-) (Produtos).",
+                  "hint": "DICA AVANÇADA: 1. Quebra H-H (+436) e Cl-Cl (+242). Total absorvido? <br/>2. Forma 2 ligações H-Cl (2 * -431). Total liberado? <br/>3. Some tudo.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "-184 kJ",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "+184 kJ"
+                    },
+                    {
+                      "id": "c",
+                      "text": "-247 kJ"
+                    },
+                    {
+                      "id": "d",
+                      "text": "+247 kJ"
+                    }
+                  ],
+                  "explanation": "<strong>Energia de Ligação:</strong><br/><br/>1. <strong>Quebra (Reagentes - Endotérmico):</strong><br/>   H-H: +436<br/>   Cl-Cl: +242<br/>   Total Absorvido: +678 kJ<br/><br/>2. <strong>Formação (Produtos - Exotérmico):</strong><br/>   2 x H-Cl: 2 * (-431) = -862 kJ<br/><br/>3. <strong>Saldo Final:</strong><br/>   ΔH = +678 - 862 = <mark>-184 kJ</mark>."
+                },
+                {
+                  "id": "q4-5-hard",
+                  "text": "[DESAFIO] A entropia (S) mede o grau de desordem de um sistema. Qual das seguintes mudanças representa um aumento de entropia (ΔS > 0)?",
+                  "context": "Onde há mais bagunça? Sólido (organizado), Líquido (médio), Gás (caos).",
+                  "hint": "DICA AVANÇADA: Procure a alternativa onde o estado físico muda para um mais desordenado (Sólido -> Líquido -> Gás) ou onde o número de moléculas de gás aumenta.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Congelamento da água (Líquido -> Sólido)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Condensação do vapor (Gás -> Líquido)"
+                    },
+                    {
+                      "id": "c",
+                      "text": "Sublimação do gelo seco (Sólido -> Gás)",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "Compressão de um gás (Volume menor)"
+                    }
+                  ],
+                  "explanation": "<strong>Entropia:</strong><br/><br/>A entropia aumenta com a desordem e a liberdade de movimento das partículas. A transição de Sólido (partículas presas) para Gás (partículas livres e caóticas) representa o maior <mark>aumento de entropia</mark> possível entre as opções."
+                },
+                {
+                  "id": "q4-6-hard",
+                  "text": "[DESAFIO] Para que uma reação seja espontânea em qualquer temperatura, quais devem ser os sinais de ΔH (entalpia) e ΔS (entropia)? Fórmula: ΔG = ΔH - TΔS.",
+                  "context": "Para ser espontânea, ΔG deve ser negativo. Se T é sempre positiva (Kelvin), como garantir que o resultado seja sempre negativo?",
+                  "hint": "DICA AVANÇADA: Você quer ΔH negativo (libera energia) e ΔS positivo (aumenta bagunça). Assim, - (algo positivo) fica mais negativo ainda.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "ΔH > 0 e ΔS < 0"
+                    },
+                    {
+                      "id": "b",
+                      "text": "ΔH < 0 e ΔS > 0",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "ΔH < 0 e ΔS < 0"
+                    },
+                    {
+                      "id": "d",
+                      "text": "ΔH > 0 e ΔS > 0"
+                    }
+                  ],
+                  "explanation": "<strong>Energia Livre de Gibbs:</strong><br/><br/>ΔG = ΔH - TΔS<br/>Para ΔG ser sempre negativo (espontâneo):<br/>1. ΔH deve ser negativo (favorece, exotérmico).<br/>2. -TΔS deve ser negativo, logo ΔS deve ser positivo (aumento de desordem).<br/><br/>Com <mark>ΔH < 0 e ΔS > 0</mark>, ambos os termos contribuem para diminuir a energia livre."
+                },
+                {
+                  "id": "q4-7-hard",
+                  "text": "[DESAFIO] Na reação A → B, a concentração de A cai de 10 mol/L para 2 mol/L em 4 minutos. Qual a velocidade média da reação em relação a A?",
+                  "context": "Velocidade = Variação da concentração / Tempo.",
+                  "hint": "DICA AVANÇADA: Quanto mudou? 10 - 2 = 8. <br/>Em quanto tempo? 4 min. <br/>Divida um pelo outro.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "1 mol/L.min"
+                    },
+                    {
+                      "id": "b",
+                      "text": "2 mol/L.min",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "4 mol/L.min"
+                    },
+                    {
+                      "id": "d",
+                      "text": "8 mol/L.min"
+                    }
+                  ],
+                  "explanation": "<strong>Velocidade Média:</strong><br/><br/>Vm = |ΔC| / Δt<br/>Vm = |2 - 10| / 4<br/>Vm = 8 / 4 = <mark>2 mol/L.min</mark>."
+                },
+                {
+                  "id": "q4-8-hard",
+                  "text": "[DESAFIO] Segundo a Teoria das Colisões, qual dos fatores abaixo NÃO aumenta a velocidade de uma reação?",
+                  "context": "Para reagir, tem que bater. Bater com força e do jeito certo. O que ajuda isso?",
+                  "hint": "DICA AVANÇADA: Temperatura aumenta agitação (ajuda). Superfície de contato aumenta área de batida (ajuda). Catalisador facilita o caminho (ajuda). E o volume do recipiente em gases?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Aumento da Temperatura"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Aumento da Superfície de Contato"
+                    },
+                    {
+                      "id": "c",
+                      "text": "Adição de um Catalisador"
+                    },
+                    {
+                      "id": "d",
+                      "text": "Aumento do Volume do recipiente (para gases)",
+                      "correct": true
+                    }
+                  ],
+                  "explanation": "<strong>Fatores Cinéticos:</strong><br/><br/>Aumentar o volume do recipiente (para gases) diminui a pressão e afasta as moléculas umas das outras. Isso <strong>diminui</strong> a frequência de colisões e, consequentemente, <mark>diminui a velocidade</mark> da reação. Os outros fatores listados aumentam a velocidade."
+                },
+                {
+                  "id": "q4-9-hard",
+                  "text": "[DESAFIO] A Energia de Ativação (Ea) é a barreira energética que os reagentes devem vencer para virar produtos. Quanto maior a Ea:",
+                  "context": "Imagine um muro alto que você tem que pular. Quanto mais alto o muro...",
+                  "hint": "DICA AVANÇADA: Mais difícil pular = Mais lenta a reação.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Mais rápida é a reação."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Mais lenta é a reação.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Mais exotérmica é a reação."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Menor é a variação de entalpia."
+                    }
+                  ],
+                  "explanation": "<strong>Energia de Ativação:</strong><br/><br/>A Ea funciona como um obstáculo. Quanto maior a barreira (Ea), menos moléculas têm energia suficiente para ultrapassá-la por segundo. Portanto, <mark>mais lenta</mark> será a reação."
+                },
+                {
+                  "id": "q4-10-hard",
+                  "text": "[DESAFIO] Qual a função principal de um catalisador em uma reação química?",
+                  "context": "O catalisador é um atalho. Ele não muda onde você começa nem onde termina, só o caminho.",
+                  "hint": "DICA AVANÇADA: Ele muda o ΔH? Não. Ele é consumido? Não. Ele abaixa o muro (Ea).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Aumentar o rendimento (quantidade de produto)."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Diminuir a Energia de Ativação, aumentando a velocidade.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Tornar a reação mais exotérmica."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Deslocar o equilíbrio para os produtos."
+                    }
+                  ],
+                  "explanation": "<strong>Catalisadores:</strong><br/><br/>Catalisadores criam um caminho alternativo para a reação (mecanismo) que exige menos energia. Ao <mark>diminuir a Energia de Ativação</mark>, eles aumentam a velocidade da reação sem serem consumidos no processo e sem alterar o ΔH."
+                },
+                {
+                  "id": "q4-11-hard",
+                  "text": "[DESAFIO] Para a reação elementar 2A + B → C, qual a expressão da Lei da Velocidade?",
+                  "context": "Em reações elementares, os expoentes na lei da velocidade são os próprios coeficientes estequiométricos.",
+                  "hint": "DICA AVANÇADA: V = k [A]^? [B]^? <br/>Olhe os números na frente de A e B.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "V = k [A][B]"
+                    },
+                    {
+                      "id": "b",
+                      "text": "V = k [A]²[B]",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "V = k [A][B]²"
+                    },
+                    {
+                      "id": "d",
+                      "text": "V = k [A]²"
+                    }
+                  ],
+                  "explanation": "<strong>Lei da Velocidade (Reação Elementar):</strong><br/><br/>Para reações que ocorrem em uma única etapa (elementares), a ordem de cada reagente é igual ao seu coeficiente na equação balanceada.<br/>Como temos 2A e 1B, a lei é <mark>V = k [A]² [B]¹</mark>."
+                },
+                {
+                  "id": "q4-12-hard",
+                  "text": "[DESAFIO] No equilíbrio químico N₂ + 3H₂ ⇌ 2NH₃, a expressão da constante de equilíbrio (Kc) é:",
+                  "context": "Kc = [Produtos] / [Reagentes]. Elevados aos seus coeficientes.",
+                  "hint": "DICA AVANÇADA: Produto: NH₃ (coeficiente 2). <br/>Reagentes: N₂ (coef 1) e H₂ (coef 3).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Kc = [NH₃] / ([N₂][H₂])"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Kc = [N₂][H₂]³ / [NH₃]²"
+                    },
+                    {
+                      "id": "c",
+                      "text": "Kc = [NH₃]² / ([N₂][H₂]³)",
+                      "correct": true
+                    },
+                    {
+                      "id": "d",
+                      "text": "Kc = [NH₃]² / ([N₂] + [H₂]³)"
+                    }
+                  ],
+                  "explanation": "<strong>Constante de Equilíbrio (Kc):</strong><br/><br/>A expressão é sempre a razão entre as concentrações dos produtos e reagentes, cada um elevado ao seu coeficiente estequiométrico.<br/>Produto: NH₃ (elevado a 2).<br/>Reagentes: N₂ (elevado a 1) e H₂ (elevado a 3).<br/>Logo, <mark>Kc = [NH₃]² / ([N₂][H₂]³)</mark>."
+                }
+              ],
+              "type": "hard",
+              "unlockDelayHours": 15
+            }
+          ]
+        },
+        {
+          "id": "q-lvl5",
+          "title": "Nível 5: Equilíbrio Químico e pH",
+          "description": "Le Chatelier, pH e pOH",
+          "introMessage": "Você está prestes a iniciar o módulo Nível 5: Equilíbrio Químico e pH. Respire fundo. A Fase 1 foca na construção da base. A Fase 2 exigirá tudo o que você aprendeu.",
+          "phases": [
+            {
+              "id": "q-lvl5-p1",
+              "title": "Fase 1: Conceitos Fundamentais",
+              "description": "Domine a base antes de avançar.",
+              "questions": [
+                {
+                  "id": "q5-1",
+                  "text": "O Princípio de Le Chatelier diz que um sistema em equilíbrio reage para minimizar perturbações. Na reação exotérmica 2SO₂ + O₂ ⇌ 2SO₃ (ΔH < 0), o que acontece se aumentarmos a temperatura?",
+                  "context": "Calor é um 'produto' na reação exotérmica. Se você adiciona calor (aumenta T), o sistema quer consumir esse calor.",
+                  "hint": "Reação exotérmica libera calor (direita). Reação endotérmica absorve calor (esquerda). Aumentar T favorece o lado endotérmico.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "O equilíbrio desloca para a direita (forma mais SO₃)."
+                    },
+                    {
+                      "id": "b",
+                      "text": "O equilíbrio desloca para a esquerda (consome SO₃).",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Não há alteração no equilíbrio."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Aumenta a constante de equilíbrio (Kc)."
+                    }
+                  ],
+                  "explanation": "<strong>Le Chatelier (Temperatura):</strong><br/><br/>Em reações exotérmicas (ΔH < 0), o calor é liberado. Aumentar a temperatura é como adicionar um 'produto' (calor). O sistema tenta consumir esse excesso deslocando-se para o sentido endotérmico (inverso), ou seja, para a <mark>esquerda</mark>."
+                },
+                {
+                  "id": "q5-2",
+                  "text": "Na reação N₂ + 3H₂ ⇌ 2NH₃, o que acontece com o equilíbrio se aumentarmos a concentração de Nitrogênio (N₂)?",
+                  "context": "Se você coloca mais ingrediente, o sistema tenta usá-lo para fazer mais produto.",
+                  "hint": "Adicionar reagente empurra a reação para os produtos.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Desloca para a esquerda (formar reagentes)."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Desloca para a direita (formar produtos).",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Não altera o equilíbrio."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Diminui a velocidade da reação direta."
+                    }
+                  ],
+                  "explanation": "<strong>Le Chatelier (Concentração):</strong><br/><br/>Ao aumentar a concentração de um reagente (N₂), o sistema busca consumir esse excesso. Para isso, a reação se desloca no sentido de formação dos produtos (<mark>direita</mark>), produzindo mais NH₃."
+                },
+                {
+                  "id": "q5-3",
+                  "text": "Considere o equilíbrio gasoso: N₂O₄(g) ⇌ 2NO₂(g). O que ocorre se aumentarmos a pressão total do sistema?",
+                  "context": "Aumentar a pressão aperta as moléculas. O sistema vai para o lado que ocupa menos espaço (menos mols de gás).",
+                  "hint": "Esquerda: 1 mol de gás. Direita: 2 mols de gás. Qual ocupa menos espaço?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Desloca para a direita (maior volume)."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Desloca para a esquerda (menor volume).",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Não afeta o equilíbrio."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Aumenta a constante Kc."
+                    }
+                  ],
+                  "explanation": "<strong>Le Chatelier (Pressão):</strong><br/><br/>O aumento da pressão favorece o lado com <mark>menor volume gasoso</mark> (menor número de mols).<br/>Reagentes: 1 mol.<br/>Produtos: 2 mols.<br/>O equilíbrio desloca para a <mark>esquerda</mark> (1 mol)."
+                },
+                {
+                  "id": "q5-4",
+                  "text": "Qual o pH de uma solução aquosa de Ácido Clorídrico (HCl) com concentração 0,01 mol/L? (Considere ionização total).",
+                  "context": "pH = -log[H⁺]. 0,01 é 10 elevado a quanto?",
+                  "hint": "0,01 = 10⁻². O log de 10⁻² é -2. O pH é o negativo disso.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "1"
+                    },
+                    {
+                      "id": "b",
+                      "text": "2",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "12"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0,01"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de pH:</strong><br/><br/>HCl é um ácido forte, ioniza 100%.<br/>[H⁺] = 0,01 mol/L = 10⁻² mol/L.<br/>pH = -log[H⁺]<br/>pH = -log(10⁻²)<br/>pH = -(-2) = <mark>2</mark>."
+                },
+                {
+                  "id": "q5-5",
+                  "text": "Qual o pOH de uma solução de NaOH 0,001 mol/L?",
+                  "context": "pOH = -log[OH⁻]. NaOH libera OH⁻.",
+                  "hint": "0,001 = 10⁻³. Qual o pOH?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "3",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "11"
+                    },
+                    {
+                      "id": "c",
+                      "text": "1"
+                    },
+                    {
+                      "id": "d",
+                      "text": "13"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de pOH:</strong><br/><br/>NaOH é base forte.<br/>[OH⁻] = 0,001 = 10⁻³ mol/L.<br/>pOH = -log(10⁻³) = <mark>3</mark>."
+                },
+                {
+                  "id": "q5-6",
+                  "text": "Se o pOH de uma solução é 4, qual é o seu pH? (Dado: pH + pOH = 14 a 25°C).",
+                  "context": "A soma sempre dá 14.",
+                  "hint": "14 - 4 = ?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "4"
+                    },
+                    {
+                      "id": "b",
+                      "text": "10",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "7"
+                    },
+                    {
+                      "id": "d",
+                      "text": "14"
+                    }
+                  ],
+                  "explanation": "<strong>Relação pH e pOH:</strong><br/><br/>pH + pOH = 14<br/>pH + 4 = 14<br/>pH = 14 - 4 = <mark>10</mark>."
+                },
+                {
+                  "id": "q5-7",
+                  "text": "O produto iônico da água (Kw) a 25°C é 10⁻¹⁴. Em uma solução neutra, qual a concentração de íons H⁺?",
+                  "context": "Na água pura, [H⁺] é igual a [OH⁻].",
+                  "hint": "x * x = 10⁻¹⁴. Qual número vezes ele mesmo dá 10⁻¹⁴?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "10⁻¹ mol/L"
+                    },
+                    {
+                      "id": "b",
+                      "text": "10⁻⁷ mol/L",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "10⁻¹⁴ mol/L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0 mol/L"
+                    }
+                  ],
+                  "explanation": "<strong>Produto Iônico da Água:</strong><br/><br/>Kw = [H⁺][OH⁻] = 10⁻¹⁴.<br/>No meio neutro, [H⁺] = [OH⁻].<br/>[H⁺]² = 10⁻¹⁴<br/>[H⁺] = √10⁻¹⁴ = <mark>10⁻⁷ mol/L</mark>."
+                },
+                {
+                  "id": "q5-8",
+                  "text": "O ácido acético (vinagre) é um ácido fraco com Ka = 1,8 x 10⁻⁵. O que significa um Ka pequeno?",
+                  "context": "Ka mede a força do ácido. Ka grande = ácido forte (solta muito H⁺).",
+                  "hint": "Se Ka é pequeno, o equilíbrio está deslocado para os reagentes (moléculas não ionizadas).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Que ele ioniza quase totalmente."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Que ele ioniza muito pouco, mantendo a maioria das moléculas intactas.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Que ele é uma base forte."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Que seu pH é muito baixo (perto de 0)."
+                    }
+                  ],
+                  "explanation": "<strong>Constante de Acidez (Ka):</strong><br/><br/>O Ka é a constante de equilíbrio da ionização. Um valor baixo (10⁻⁵) indica que o numerador (íons produtos) é muito pequeno comparado ao denominador (ácido não ionizado). Ou seja, o ácido <mark>ioniza muito pouco</mark>."
+                },
+                {
+                  "id": "q5-9",
+                  "text": "Uma solução tampão é capaz de resistir a variações bruscas de pH. Ela é formada geralmente por:",
+                  "context": "Precisa ter alguém para neutralizar ácido e alguém para neutralizar base.",
+                  "hint": "Um ácido fraco e seu sal (base conjugada) ou uma base fraca e seu sal.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Um ácido forte e uma base forte."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Um ácido fraco e um sal desse ácido.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Apenas água e sal."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Dois ácidos fortes."
+                    }
+                  ],
+                  "explanation": "<strong>Solução Tampão:</strong><br/><br/>Tampões são compostos por um par conjugado ácido-base fraco (ex: Ácido Acético + Acetato de Sódio). Isso permite que o sistema consuma tanto H⁺ quanto OH⁻ adicionados, <mark>mantendo o pH estável</mark>."
+                },
+                {
+                  "id": "q5-10",
+                  "text": "O sal Cloreto de Amônio (NH₄Cl) vem da reação entre HCl (ácido forte) e NH₃ (base fraca). Ao dissolver esse sal em água, a solução será:",
+                  "context": "Quem é mais forte ganha. Ácido forte + Base fraca = ?",
+                  "hint": "O pai forte define o caráter do filho.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Neutra (pH = 7)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Ácida (pH < 7)",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Básica (pH > 7)"
+                    },
+                    {
+                      "id": "d",
+                      "text": "Impossível determinar"
+                    }
+                  ],
+                  "explanation": "<strong>Hidrólise Salina:</strong><br/><br/>NH₄Cl provém de Ácido Forte (HCl) e Base Fraca (NH₄OH).<br/>O cátion da base fraca (NH₄⁺) sofre hidrólise liberando H⁺.<br/>NH₄⁺ + H₂O ⇌ NH₄OH + H⁺<br/>Logo, a solução torna-se <mark>Ácida</mark>."
+                },
+                {
+                  "id": "q5-11",
+                  "text": "Em uma curva de titulação de ácido forte com base forte, o ponto de equivalência ocorre em pH 7. Qual o melhor indicador para identificar esse ponto?",
+                  "context": "O indicador deve mudar de cor perto do pH de viragem.",
+                  "hint": "Fenolftaleína vira entre 8-10. Azul de Bromotimol vira entre 6-7,6. Alaranjado de Metila entre 3-4.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Alaranjado de Metila (viragem 3,1 - 4,4)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Azul de Bromotimol (viragem 6,0 - 7,6)",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Fenolftaleína (viragem 8,2 - 10,0)"
+                    },
+                    {
+                      "id": "d",
+                      "text": "Qualquer um serve."
+                    }
+                  ],
+                  "explanation": "<strong>Indicadores Ácido-Base:</strong><br/><br/>Para uma titulação Forte-Forte, o salto de pH é brusco ao redor de 7. O <mark>Azul de Bromotimol</mark> tem sua faixa de transição (6,0 - 7,6) exatamente englobando o ponto de equivalência (pH 7), sendo o mais indicado."
+                },
+                {
+                  "id": "q5-12",
+                  "text": "Qual o número de oxidação (NOx) do Enxofre (S) na molécula de Ácido Sulfúrico (H₂SO₄)?",
+                  "context": "H é +1. O é -2. A soma de tudo tem que dar zero.",
+                  "hint": "2*(+1) + S + 4*(-2) = 0. <br/>+2 + S - 8 = 0. <br/>S - 6 = 0.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "+4"
+                    },
+                    {
+                      "id": "b",
+                      "text": "+6",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "-2"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de NOx:</strong><br/><br/>H₂SO₄ (Molécula neutra, soma = 0)<br/>H: +1 (x2 = +2)<br/>O: -2 (x4 = -8)<br/>S: x<br/><br/>+2 + x - 8 = 0<br/>x - 6 = 0<br/>x = <mark>+6</mark>."
+                }
+              ],
+              "type": "standard"
+            },
+            {
+              "id": "q-lvl5-p2",
+              "title": "Fase 2: Aprofundamento Crítico",
+              "description": "Questões complexas com cronômetro de desbloqueio.",
+              "questions": [
+                {
+                  "id": "q5-1-hard",
+                  "text": "[DESAFIO] O Princípio de Le Chatelier diz que um sistema em equilíbrio reage para minimizar perturbações. Na reação exotérmica 2SO₂ + O₂ ⇌ 2SO₃ (ΔH < 0), o que acontece se aumentarmos a temperatura?",
+                  "context": "Calor é um 'produto' na reação exotérmica. Se você adiciona calor (aumenta T), o sistema quer consumir esse calor.",
+                  "hint": "DICA AVANÇADA: Reação exotérmica libera calor (direita). Reação endotérmica absorve calor (esquerda). Aumentar T favorece o lado endotérmico.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "O equilíbrio desloca para a direita (forma mais SO₃)."
+                    },
+                    {
+                      "id": "b",
+                      "text": "O equilíbrio desloca para a esquerda (consome SO₃).",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Não há alteração no equilíbrio."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Aumenta a constante de equilíbrio (Kc)."
+                    }
+                  ],
+                  "explanation": "<strong>Le Chatelier (Temperatura):</strong><br/><br/>Em reações exotérmicas (ΔH < 0), o calor é liberado. Aumentar a temperatura é como adicionar um 'produto' (calor). O sistema tenta consumir esse excesso deslocando-se para o sentido endotérmico (inverso), ou seja, para a <mark>esquerda</mark>."
+                },
+                {
+                  "id": "q5-2-hard",
+                  "text": "[DESAFIO] Na reação N₂ + 3H₂ ⇌ 2NH₃, o que acontece com o equilíbrio se aumentarmos a concentração de Nitrogênio (N₂)?",
+                  "context": "Se você coloca mais ingrediente, o sistema tenta usá-lo para fazer mais produto.",
+                  "hint": "DICA AVANÇADA: Adicionar reagente empurra a reação para os produtos.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Desloca para a esquerda (formar reagentes)."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Desloca para a direita (formar produtos).",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Não altera o equilíbrio."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Diminui a velocidade da reação direta."
+                    }
+                  ],
+                  "explanation": "<strong>Le Chatelier (Concentração):</strong><br/><br/>Ao aumentar a concentração de um reagente (N₂), o sistema busca consumir esse excesso. Para isso, a reação se desloca no sentido de formação dos produtos (<mark>direita</mark>), produzindo mais NH₃."
+                },
+                {
+                  "id": "q5-3-hard",
+                  "text": "[DESAFIO] Considere o equilíbrio gasoso: N₂O₄(g) ⇌ 2NO₂(g). O que ocorre se aumentarmos a pressão total do sistema?",
+                  "context": "Aumentar a pressão aperta as moléculas. O sistema vai para o lado que ocupa menos espaço (menos mols de gás).",
+                  "hint": "DICA AVANÇADA: Esquerda: 1 mol de gás. Direita: 2 mols de gás. Qual ocupa menos espaço?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Desloca para a direita (maior volume)."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Desloca para a esquerda (menor volume).",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Não afeta o equilíbrio."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Aumenta a constante Kc."
+                    }
+                  ],
+                  "explanation": "<strong>Le Chatelier (Pressão):</strong><br/><br/>O aumento da pressão favorece o lado com <mark>menor volume gasoso</mark> (menor número de mols).<br/>Reagentes: 1 mol.<br/>Produtos: 2 mols.<br/>O equilíbrio desloca para a <mark>esquerda</mark> (1 mol)."
+                },
+                {
+                  "id": "q5-4-hard",
+                  "text": "[DESAFIO] Qual o pH de uma solução aquosa de Ácido Clorídrico (HCl) com concentração 0,01 mol/L? (Considere ionização total).",
+                  "context": "pH = -log[H⁺]. 0,01 é 10 elevado a quanto?",
+                  "hint": "DICA AVANÇADA: 0,01 = 10⁻². O log de 10⁻² é -2. O pH é o negativo disso.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "1"
+                    },
+                    {
+                      "id": "b",
+                      "text": "2",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "12"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0,01"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de pH:</strong><br/><br/>HCl é um ácido forte, ioniza 100%.<br/>[H⁺] = 0,01 mol/L = 10⁻² mol/L.<br/>pH = -log[H⁺]<br/>pH = -log(10⁻²)<br/>pH = -(-2) = <mark>2</mark>."
+                },
+                {
+                  "id": "q5-5-hard",
+                  "text": "[DESAFIO] Qual o pOH de uma solução de NaOH 0,001 mol/L?",
+                  "context": "pOH = -log[OH⁻]. NaOH libera OH⁻.",
+                  "hint": "DICA AVANÇADA: 0,001 = 10⁻³. Qual o pOH?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "3",
+                      "correct": true
+                    },
+                    {
+                      "id": "b",
+                      "text": "11"
+                    },
+                    {
+                      "id": "c",
+                      "text": "1"
+                    },
+                    {
+                      "id": "d",
+                      "text": "13"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de pOH:</strong><br/><br/>NaOH é base forte.<br/>[OH⁻] = 0,001 = 10⁻³ mol/L.<br/>pOH = -log(10⁻³) = <mark>3</mark>."
+                },
+                {
+                  "id": "q5-6-hard",
+                  "text": "[DESAFIO] Se o pOH de uma solução é 4, qual é o seu pH? (Dado: pH + pOH = 14 a 25°C).",
+                  "context": "A soma sempre dá 14.",
+                  "hint": "DICA AVANÇADA: 14 - 4 = ?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "4"
+                    },
+                    {
+                      "id": "b",
+                      "text": "10",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "7"
+                    },
+                    {
+                      "id": "d",
+                      "text": "14"
+                    }
+                  ],
+                  "explanation": "<strong>Relação pH e pOH:</strong><br/><br/>pH + pOH = 14<br/>pH + 4 = 14<br/>pH = 14 - 4 = <mark>10</mark>."
+                },
+                {
+                  "id": "q5-7-hard",
+                  "text": "[DESAFIO] O produto iônico da água (Kw) a 25°C é 10⁻¹⁴. Em uma solução neutra, qual a concentração de íons H⁺?",
+                  "context": "Na água pura, [H⁺] é igual a [OH⁻].",
+                  "hint": "DICA AVANÇADA: x * x = 10⁻¹⁴. Qual número vezes ele mesmo dá 10⁻¹⁴?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "10⁻¹ mol/L"
+                    },
+                    {
+                      "id": "b",
+                      "text": "10⁻⁷ mol/L",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "10⁻¹⁴ mol/L"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0 mol/L"
+                    }
+                  ],
+                  "explanation": "<strong>Produto Iônico da Água:</strong><br/><br/>Kw = [H⁺][OH⁻] = 10⁻¹⁴.<br/>No meio neutro, [H⁺] = [OH⁻].<br/>[H⁺]² = 10⁻¹⁴<br/>[H⁺] = √10⁻¹⁴ = <mark>10⁻⁷ mol/L</mark>."
+                },
+                {
+                  "id": "q5-8-hard",
+                  "text": "[DESAFIO] O ácido acético (vinagre) é um ácido fraco com Ka = 1,8 x 10⁻⁵. O que significa um Ka pequeno?",
+                  "context": "Ka mede a força do ácido. Ka grande = ácido forte (solta muito H⁺).",
+                  "hint": "DICA AVANÇADA: Se Ka é pequeno, o equilíbrio está deslocado para os reagentes (moléculas não ionizadas).",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Que ele ioniza quase totalmente."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Que ele ioniza muito pouco, mantendo a maioria das moléculas intactas.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Que ele é uma base forte."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Que seu pH é muito baixo (perto de 0)."
+                    }
+                  ],
+                  "explanation": "<strong>Constante de Acidez (Ka):</strong><br/><br/>O Ka é a constante de equilíbrio da ionização. Um valor baixo (10⁻⁵) indica que o numerador (íons produtos) é muito pequeno comparado ao denominador (ácido não ionizado). Ou seja, o ácido <mark>ioniza muito pouco</mark>."
+                },
+                {
+                  "id": "q5-9-hard",
+                  "text": "[DESAFIO] Uma solução tampão é capaz de resistir a variações bruscas de pH. Ela é formada geralmente por:",
+                  "context": "Precisa ter alguém para neutralizar ácido e alguém para neutralizar base.",
+                  "hint": "DICA AVANÇADA: Um ácido fraco e seu sal (base conjugada) ou uma base fraca e seu sal.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Um ácido forte e uma base forte."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Um ácido fraco e um sal desse ácido.",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Apenas água e sal."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Dois ácidos fortes."
+                    }
+                  ],
+                  "explanation": "<strong>Solução Tampão:</strong><br/><br/>Tampões são compostos por um par conjugado ácido-base fraco (ex: Ácido Acético + Acetato de Sódio). Isso permite que o sistema consuma tanto H⁺ quanto OH⁻ adicionados, <mark>mantendo o pH estável</mark>."
+                },
+                {
+                  "id": "q5-10-hard",
+                  "text": "[DESAFIO] O sal Cloreto de Amônio (NH₄Cl) vem da reação entre HCl (ácido forte) e NH₃ (base fraca). Ao dissolver esse sal em água, a solução será:",
+                  "context": "Quem é mais forte ganha. Ácido forte + Base fraca = ?",
+                  "hint": "DICA AVANÇADA: O pai forte define o caráter do filho.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Neutra (pH = 7)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Ácida (pH < 7)",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Básica (pH > 7)"
+                    },
+                    {
+                      "id": "d",
+                      "text": "Impossível determinar"
+                    }
+                  ],
+                  "explanation": "<strong>Hidrólise Salina:</strong><br/><br/>NH₄Cl provém de Ácido Forte (HCl) e Base Fraca (NH₄OH).<br/>O cátion da base fraca (NH₄⁺) sofre hidrólise liberando H⁺.<br/>NH₄⁺ + H₂O ⇌ NH₄OH + H⁺<br/>Logo, a solução torna-se <mark>Ácida</mark>."
+                },
+                {
+                  "id": "q5-11-hard",
+                  "text": "[DESAFIO] Em uma curva de titulação de ácido forte com base forte, o ponto de equivalência ocorre em pH 7. Qual o melhor indicador para identificar esse ponto?",
+                  "context": "O indicador deve mudar de cor perto do pH de viragem.",
+                  "hint": "DICA AVANÇADA: Fenolftaleína vira entre 8-10. Azul de Bromotimol vira entre 6-7,6. Alaranjado de Metila entre 3-4.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Alaranjado de Metila (viragem 3,1 - 4,4)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Azul de Bromotimol (viragem 6,0 - 7,6)",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "Fenolftaleína (viragem 8,2 - 10,0)"
+                    },
+                    {
+                      "id": "d",
+                      "text": "Qualquer um serve."
+                    }
+                  ],
+                  "explanation": "<strong>Indicadores Ácido-Base:</strong><br/><br/>Para uma titulação Forte-Forte, o salto de pH é brusco ao redor de 7. O <mark>Azul de Bromotimol</mark> tem sua faixa de transição (6,0 - 7,6) exatamente englobando o ponto de equivalência (pH 7), sendo o mais indicado."
+                },
+                {
+                  "id": "q5-12-hard",
+                  "text": "[DESAFIO] Qual o número de oxidação (NOx) do Enxofre (S) na molécula de Ácido Sulfúrico (H₂SO₄)?",
+                  "context": "H é +1. O é -2. A soma de tudo tem que dar zero.",
+                  "hint": "DICA AVANÇADA: 2*(+1) + S + 4*(-2) = 0. <br/>+2 + S - 8 = 0. <br/>S - 6 = 0.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "+4"
+                    },
+                    {
+                      "id": "b",
+                      "text": "+6",
+                      "correct": true
+                    },
+                    {
+                      "id": "c",
+                      "text": "-2"
+                    },
+                    {
+                      "id": "d",
+                      "text": "0"
+                    }
+                  ],
+                  "explanation": "<strong>Cálculo de NOx:</strong><br/><br/>H₂SO₄ (Molécula neutra, soma = 0)<br/>H: +1 (x2 = +2)<br/>O: -2 (x4 = -8)<br/>S: x<br/><br/>+2 + x - 8 = 0<br/>x - 6 = 0<br/>x = <mark>+6</mark>."
+                }
+              ],
+              "type": "hard",
+              "unlockDelayHours": 15
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

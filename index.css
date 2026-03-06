@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* ── Digital Highlighter Effect ────────────────────────────── */
+@layer base {
+  mark {
+    /* Core highlight styling */
+    background: linear-gradient(
+      135deg,
+      rgba(34, 211, 238, 0.18) 0%,    /* cyan-400 */
+      rgba(52, 211, 153, 0.22) 40%,    /* emerald-400 */
+      rgba(250, 204, 21, 0.20) 100%    /* yellow-400 */
+    );
+    color: #fef9c3;                    /* yellow-100 — bright readable text */
+    font-weight: 700;
+    font-size: 1.05em;
+
+    /* Spacing & shape */
+    padding: 2px 8px;
+    margin: 0 2px;
+    border-radius: 6px;
+
+    /* Glass-like border */
+    border-bottom: 2px solid rgba(250, 204, 21, 0.55);
+    border-left: 2px solid rgba(52, 211, 153, 0.30);
+
+    /* Glow shadow — subtle pulsing aura */
+    box-shadow:
+      0 0 8px rgba(52, 211, 153, 0.25),
+      0 0 20px rgba(34, 211, 238, 0.10),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+    /* Ensure multi-line highlights look correct */
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+
+    /* Pulse animation */
+    animation: highlighter-pulse 3s ease-in-out infinite;
+  }
+
+  @keyframes highlighter-pulse {
+    0%, 100% {
+      box-shadow:
+        0 0 8px rgba(52, 211, 153, 0.25),
+        0 0 20px rgba(34, 211, 238, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+    50% {
+      box-shadow:
+        0 0 14px rgba(52, 211, 153, 0.40),
+        0 0 30px rgba(34, 211, 238, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+  }
+}
